@@ -1648,7 +1648,7 @@ function quranSetSurahLabel(n) {
 
     /* deep link to this surah on quran.com (e.g. https://quran.com/33, label "quran.com/33") */
     const qcom = document.getElementById('quranComLink');
-    if (qcom) qcom.href = 'https://quran.com/' + n;
+    if (qcom) qcom.href = 'https://quran.com/' + n + '?readingMode=verse-by-verse';
     quranSetText('quranComLinkText', 'quran.com/' + n);
 
     /* prostration marker — shown only for surahs that contain an ayat as-sajdah */
