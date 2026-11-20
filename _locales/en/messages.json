@@ -103,6 +103,150 @@
     "message": "Offsets & Adhans",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Quran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Reciter",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Listen",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pause",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Next",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Previous",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Jump to surah…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Mark completed",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Completed",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Surah",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Khatm progress",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Congratulations on your khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Restart",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Auto-continue next surah",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajdah",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "This surah contains a verse of prostration (ayat as-sajdah)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favorite",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Upcoming Holy Days",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Today",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Tomorrow",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "in {n} days",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "No upcoming holy days",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamic New Year",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Day of Ashura",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid an-Nabi ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra and Mi'raj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "First Day of Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Mid-Sha'ban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "First Day of Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "First Day of Dhu al-Hijjah",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Day of Tarwiyah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Day of Arafah",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Adhan & Qur'an Audio Volume",
     "description": ""

@@ -103,6 +103,150 @@
     "message": "Ustawienia Offsetu i Adhany",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Koran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Recytator",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Słuchaj",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pauza",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Następna",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Poprzednia",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Przejdź do sury…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Oznacz jako ukończoną",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Ukończona",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sura",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Postęp khatmu",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Gratulacje z okazji ukończenia khatmu!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Zacznij od nowa",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Automatycznie odtwarzaj następną surę",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sadżda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Ta sura zawiera werset z pokłonem (ajat as-sadżda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Ulubiony",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Nadchodzące święta",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Dziś",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Jutro",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "za {n} dni",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Brak nadchodzących świąt",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamski Nowy Rok",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Dzień Aszury",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (urodziny Proroka ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra i Mi'radż",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Pierwszy dzień Radżab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Połowa Szaban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Pierwszy dzień Ramadanu",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Kadr (Noc Przeznaczenia)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Id al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Pierwszy dzień Zu al-Hidżdża",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Dzień Tarwija",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Dzień Arafat",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Id al-Adha (Święto Ofiarowania)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Głośność Adhanu i Koranu",
     "description": ""

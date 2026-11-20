@@ -103,6 +103,150 @@
     "message": "Configuración de Desplazamiento y Adhane",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Corán",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Recitador",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Escuchar",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pausar",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Siguiente",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Anterior",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Ir a la sura…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Marcar como completada",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Completada",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sura",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Progreso del khatm",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "¡Felicidades por tu khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Reiniciar",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Continuar automáticamente con la siguiente sura",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sachda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Esta sura contiene un versículo de postración (ayat as-sachda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favorito",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Próximas fiestas sagradas",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Hoy",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Mañana",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "en {n} días",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "No hay fiestas próximas",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Año Nuevo islámico",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Día de la Ashura",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (Nacimiento del Profeta ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra y Mi'ray",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Primer día de Rayab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib (Noche de los Deseos)",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Mitad de Sha'bán",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Primer día del Ramadán",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Noche del Destino)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Primer día de Dhu al-Hiyyah",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Día de Tarwiya",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Día de Arafat",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Volumen de Adhan y Corán",
     "description": ""

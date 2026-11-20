@@ -103,6 +103,150 @@
     "message": "Offset-Einstellungen und Gebetsrufe",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Koran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Rezitator",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Anhören",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pause",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Weiter",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Zurück",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Zur Sure springen…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Als abgeschlossen markieren",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Abgeschlossen",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sure",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Khatm-Fortschritt",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Glückwunsch zu deinem Khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Neu starten",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Nächste Sure automatisch fortsetzen",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sadschda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Diese Sure enthält einen Niederwerfungsvers (Ayat as-Sadschda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favorit",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Kommende Feiertage",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Heute",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Morgen",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "in {n} Tagen",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Keine bevorstehenden Feiertage",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamisches Neujahr",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Aschura-Tag",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (Geburtstag des Propheten ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra und Miradsch",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Erster Tag des Radschab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib (Nacht der Wünsche)",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Mitte Schaban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Erster Tag des Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Nacht der Bestimmung)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr (Fest des Fastenbrechens)",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Erster Tag des Dhu al-Hidscha",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Tag von Tarwiya",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Tag von Arafat",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha (Opferfest)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Adhan- & Koran-Lautstärke",
     "description": ""

@@ -103,6 +103,150 @@
     "message": "ऑफ़सेट सेटिंग्स और अज़ान",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "क़ुरआन",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "क़ारी",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "सुनें",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "रोकें",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "अगला",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "पिछला",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "सूरह पर जाएँ…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "पूर्ण के रूप में चिह्नित करें",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "पूर्ण",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "सूरह",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "ख़त्म की प्रगति",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "आपके ख़त्म पर बधाई!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "फिर से शुरू करें",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "अगली सूरह अपने आप चलाएँ",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "सजदा",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "इस सूरह में सजदे की आयत है (आयत अस-सजदा)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "पसंदीदा",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "आगामी पावन दिन",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "आज",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "कल",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} दिन में",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "कोई आगामी पावन दिन नहीं",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "इस्लामी नव वर्ष",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "आशूरा का दिन",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "मौलिद (पैग़म्बर ﷺ का जन्मदिन)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "इसरा और मेराज",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "रजब का पहला दिन",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "लैलतुर-रग़ाइब",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "शाबान की 15वीं रात",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "रमज़ान का पहला दिन",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "लैलतुल-क़द्र (शब-ए-क़द्र)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "ईद-उल-फ़ित्र",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "ज़िलहिज्जा का पहला दिन",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "तरविया का दिन",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "अरफ़ा का दिन",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "ईद-उल-अज़हा (बकरीद)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "अज़ान और क़ुरआन की आवाज़",
     "description": ""

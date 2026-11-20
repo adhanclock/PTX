@@ -103,6 +103,150 @@
     "message": "オフセット設定とアザーン",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "クルアーン",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "朗誦者",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "再生",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "一時停止",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "次へ",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "前へ",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "スーラへ移動…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "完了としてマーク",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "完了",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "スーラ",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "ハトムの進捗",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "ハトム達成おめでとうございます!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "最初から",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "次のスーラを自動で続ける",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "サジダ",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "このスーラには跪拝の節(アーヤ・アッサジダ)があります",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "お気に入り",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "今後の聖日",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "今日",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "明日",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n}日後",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "今後の聖日はありません",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "イスラム暦の新年",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "アーシューラーの日",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "マウリド(預言者ﷺの生誕祭)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "イスラーとミウラージュ",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "ラジャブ月の初日",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "ライラトゥル・ラガーイブ",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "シャアバーン月の中日",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "ラマダーン月の初日",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "ライラトゥル・カドル(力の夜)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "イード・アル=フィトル",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "ズルヒッジャ月の初日",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "タルウィーヤの日",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "アラファの日",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "イード・アル=アドハー(犠牲祭)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "アザーンとクルアーンの音量",
     "description": ""

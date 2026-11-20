@@ -103,6 +103,150 @@
     "message": "Offsetinställningar och Adhaner",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Koranen",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Recitatör",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Lyssna",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pausa",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Nästa",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Föregående",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Gå till sura…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Markera som klar",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Klar",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sura",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Khatm-framsteg",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Grattis till din khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Börja om",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Fortsätt automatiskt med nästa sura",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Denna sura innehåller en prostrationsvers (ayat as-sajda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favorit",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Kommande helgdagar",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Idag",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Imorgon",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "om {n} dagar",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Inga kommande helgdagar",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamiskt nyår",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Ashuradagen",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (profeten ﷺ:s födelsedag)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra och Miraj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Första dagen i Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Mitten av Shaban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Första dagen i Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Makternas natt)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Första dagen i Dhu al-Hijja",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Tarwiyahdagen",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Arafadagen",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha (Offerhögtiden)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Volym för Adhan och Koran",
     "description": ""

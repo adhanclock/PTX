@@ -103,6 +103,150 @@
     "message": "إعدادات التمكين والأذان",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "القرآن",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "القارئ",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "استماع",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "إيقاف",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "التالي",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "السابق",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "انتقل إلى سورة…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "تحديد كمكتمل",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "مكتمل",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "سورة",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "الختمة",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "مبارك عليك الختم!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "ابدأ من جديد",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "الاستمرار إلى السورة التالية",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "سجدة",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "تحتوي هذه السورة على آية سجدة",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "المفضلة",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "الأيام المباركة القادمة",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "اليوم",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "غدًا",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "بعد {n} يوم",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "لا توجد أيام مباركة قادمة",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "رأس السنة الهجرية",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "يوم عاشوراء",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "المولد النبوي ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "الإسراء والمعراج",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "أول أيام رجب",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "ليلة الرغائب",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "ليلة النصف من شعبان",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "أول أيام رمضان",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "ليلة القدر",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "عيد الفطر",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "أول أيام ذي الحجة",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "يوم التروية",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "يوم عرفة",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "عيد الأضحى",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "مستوى صوت الأذان والقرآن",
     "description": ""

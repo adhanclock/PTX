@@ -103,6 +103,150 @@
     "message": "ஆஃப்செட் அமைப்புகள் மற்றும் அசான்",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "குர்ஆன்",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "ஓதுபவர்",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "கேளுங்கள்",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "இடைநிறுத்து",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "அடுத்தது",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "முந்தையது",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "சூராவுக்குச் செல்",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "நிறைவு எனக் குறி",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "நிறைவு",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "சூரா",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "கத்தம் முன்னேற்றம்",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "உங்கள் கத்தமுக்கு வாழ்த்துகள்!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "மீண்டும் தொடங்கு",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "அடுத்த சூராவைத் தானாகத் தொடர்",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "ஸஜ்தா",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "இந்த சூராவில் ஸஜ்தா வசனம் உள்ளது (ஆயத்துஸ் ஸஜ்தா)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "பிடித்தவை",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "வரவிருக்கும் புனித நாட்கள்",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "இன்று",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "நாளை",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} நாட்களில்",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "வரவிருக்கும் புனித நாட்கள் இல்லை",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "இஸ்லாமிய புத்தாண்டு",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "ஆஷூரா நாள்",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "மௌலித் (நபி ﷺ பிறந்த நாள்)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "இஸ்ரா மற்றும் மிஃராஜ்",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "ரஜப் மாதத்தின் முதல் நாள்",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "லைலத்துர் ரகாயிப்",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "ஷஃபான் நடுஇரவு (பராஅத்)",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "ரமலான் மாதத்தின் முதல் நாள்",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "லைலத்துல் கத்ர்",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "ஈதுல் ஃபித்ர் (நோன்புப் பெருநாள்)",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "துல்ஹஜ் மாதத்தின் முதல் நாள்",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "தர்வியா நாள்",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "அரஃபா நாள்",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "ஈதுல் அள்ஹா (ஹஜ்ஜுப் பெருநாள்)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "அசான் & குர்ஆன் ஒலி அளவு",
     "description": ""

@@ -103,6 +103,150 @@
     "message": "Tetapan Offset & Azan",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Al-Quran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Qari",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Dengar",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Jeda",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Seterusnya",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Sebelumnya",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Pergi ke surah…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Tandakan selesai",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Selesai",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Surah",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Kemajuan khatam",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Tahniah atas khatam anda!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Mula semula",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Teruskan automatik ke surah seterusnya",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajdah",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Surah ini mengandungi ayat sajdah (ayat as-sajdah)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Kegemaran",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Hari Kebesaran Akan Datang",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Hari ini",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Esok",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "dalam {n} hari",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Tiada hari kebesaran akan datang",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Tahun Baru Hijrah",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Hari Asyura",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Maulidur Rasul ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Israk Mikraj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Hari Pertama Rejab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Lailaturagaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Nisfu Syaaban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Hari Pertama Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Lailatulqadar",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Hari Raya Aidilfitri",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Hari Pertama Zulhijah",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Hari Tarwiah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Hari Arafah",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Hari Raya Aidiladha",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Volum Azan & Al-Quran",
     "description": ""

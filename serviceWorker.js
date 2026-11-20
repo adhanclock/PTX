@@ -1098,13 +1098,11 @@ function drawPauseIcon(canvas, color) {
     canvas.restore();
 }
 
-/* Localized Qur'an UI string (mirrors quranT in index.js), read from quranLocale in vars.js —
-   pulled into the worker via praytimes.js's importScripts. Falls back to English, then the key. */
+/* Localized Qur'an UI string (mirrors quranT in index.js), read from the quran<Name>Text keys in
+   _locales via appData.i18n. Falls back to the bare key. */
 function quranStr(key) {
-    const lang = (appData && appData.i18n && appData.i18n.languageCode) || 'en';
-    const table = (typeof quranLocale !== 'undefined') ? quranLocale : {};
-    const t = table[lang] || table.en || {};
-    return t[key] || (table.en && table.en[key]) || key;
+    const i18n = (appData && appData.i18n) || {};
+    return i18n['quran' + key.charAt(0).toUpperCase() + key.slice(1) + 'Text'] || key;
 }
 
 /* Hover tooltip shown while playing, e.g. "Surah Al-Faatiha" (en/tr); Arabic uses the surah's

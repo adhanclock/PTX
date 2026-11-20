@@ -103,6 +103,150 @@
     "message": "Offset-instellingen en Adhans",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Koran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Voordrager",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Luisteren",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pauze",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Volgende",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Vorige",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Ga naar soera…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Markeren als voltooid",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Voltooid",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Soera",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Khatm-voortgang",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Gefeliciteerd met je khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Opnieuw",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Volgende soera automatisch afspelen",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sadjda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Deze soera bevat een buigingsvers (ayat as-sadjda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favoriet",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Aankomende feestdagen",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Vandaag",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Morgen",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "over {n} dagen",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Geen aankomende feestdagen",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamitisch Nieuwjaar",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Asjoera",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (geboortedag van de Profeet ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra en Mi'raj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Eerste dag van Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib (Nacht van de Wensen)",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Halverwege Sha'ban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Eerste dag van de Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Nacht van de Beschikking)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr (Suikerfeest)",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Eerste dag van Dhu al-Hijja",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Dag van Tarwiyah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Dag van Arafat",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha (Offerfeest)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Volume van Adhan en Koran",
     "description": ""

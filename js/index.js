@@ -460,6 +460,9 @@ $(function () {
                 appData.i18n = i18nValues;
                 saveAppDataAndRefresh(appData);
                 displayAdhansAndOffsets();
+                /* the Qur'an tab's labels are built once (quranBuilt) from quranT(); rebuild them in the new language */
+                quranBuilt = false;
+                renderQuranPlayer();
             });
         });
     });
@@ -1217,15 +1220,11 @@ const calHijriOffset = () => (appData && appData.settings && appData.settings.hi
 const calEsc = (s) => String(s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-/* Calendar/holy-day strings, with English fallback (see calendarLocale in vars.js). */
+/* Calendar/holy-day strings from the active locale's _locales messages (keys calendar<Name>Text,
+   cached in appData.i18n like every other label); falls back to the bare key if one is missing. */
 const calT = (key) => {
-    const table = (typeof calendarLocale !== 'undefined') ? calendarLocale : {};
-    const lang = calLang();
-    const base = lang.split(/[-_]/)[0];
-    return (table[lang] && table[lang][key])
-        || (table[base] && table[base][key])
-        || (table.en && table.en[key])
-        || key;
+    const i18n = (appData && appData.i18n) || {};
+    return i18n['calendar' + key.charAt(0).toUpperCase() + key.slice(1) + 'Text'] || key;
 };
 
 /* Hijri (islamic-umalqura) components for a date, as integers. Uses the 'en'
@@ -1482,11 +1481,11 @@ const quranSend = (msg) => {
     if (navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage(msg);
 };
 
-/* localized UI string with English fallback (see quranLocale in vars.js) */
+/* localized Qur'an-tab string from the active locale's _locales messages (keys quran<Name>Text,
+   cached in appData.i18n like every other label); falls back to the bare key if one is missing */
 const quranT = (key) => {
-    const table = (typeof quranLocale !== 'undefined') ? quranLocale : {};
-    const t = table[calLang()] || table.en || {};
-    return t[key] || (table.en && table.en[key]) || key;
+    const i18n = (appData && appData.i18n) || {};
+    return i18n['quran' + key.charAt(0).toUpperCase() + key.slice(1) + 'Text'] || key;
 };
 
 const quranSetText = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
@@ -1969,6 +1968,36 @@ function quranRenderKhatm() {
         quranApplyKhatm();
     }).catch(() => { });
 }
+/* "you are here" marker: the segments are exactly time-proportional (so e.g. Al-Kahf sits where it
+   should), which leaves short surahs sub-pixel. Instead of padding every segment, draw a gold
+   overlay on the loaded surah that is never narrower than QURAN_KHATM_CURSOR_MIN viewBox units,
+   centred on the real segment so nothing else shifts. Hidden when the loaded surah is read. */
+const QURAN_KHATM_CURSOR_MIN = 8;
+function quranPlaceKhatmCursor() {
+    const host = document.getElementById('quranKhatmBar');
+    const svg = host && host.querySelector('svg');
+    if (!svg) return;
+    let cur = svg.querySelector('#quranKhatmCursor');
+    const g = quranCompletedSet.has(quranCurrentSurahNum) ? null
+        : svg.querySelector('#surah-' + String(quranCurrentSurahNum).padStart(3, '0'));
+    const r = g && g.querySelector('rect');
+    if (!r) { if (cur) cur.setAttribute('visibility', 'hidden'); return; }
+    if (!cur) {
+        cur = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+        cur.id = 'quranKhatmCursor';
+        cur.setAttribute('fill', '#fbbf24');
+        cur.setAttribute('pointer-events', 'none');
+        svg.appendChild(cur);
+    }
+    const x = parseFloat(r.getAttribute('x')), w = parseFloat(r.getAttribute('width'));
+    const cw = Math.max(w, QURAN_KHATM_CURSOR_MIN);
+    const cx = Math.min(Math.max(x + w / 2 - cw / 2, 0), 1000 - cw);
+    cur.setAttribute('x', cx);
+    cur.setAttribute('width', cw);
+    cur.setAttribute('y', r.getAttribute('y'));
+    cur.setAttribute('height', r.getAttribute('height'));
+    cur.setAttribute('visibility', 'visible');
+}
 function quranApplyKhatm() {
     const host = document.getElementById('quranKhatmBar');
     if (host) {
@@ -1987,6 +2016,7 @@ function quranApplyKhatm() {
             }
         }
     }
+    quranPlaceKhatmCursor();
     quranSetText('quranKhatmCount', quranCompletedSet.size + ' / ' + QURAN_SURAH_COUNT);
     /* warm-gold celebration overlay — shown while the khatm is complete; the only way out is Restart.
        Nested in #quranTab, so it hides with the tab and can't cover another one. */
@@ -2013,6 +2043,7 @@ function quranMarkCurrentSurah() {
         const g = host.querySelector('#surah-' + String(quranCurrentSurahNum).padStart(3, '0'));
         if (g) { g.classList.remove('unread'); g.classList.add('current'); }
     }
+    quranPlaceKhatmCursor();
 }
 
 /* ---- render (tab open) + live refresh ---- */

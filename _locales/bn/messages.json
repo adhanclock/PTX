@@ -103,6 +103,150 @@
     "message": "অফসেট সেটিংস এবং আযানসমূহ",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "কুরআন",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "ক্বারী",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "শুনুন",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "বিরতি",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "পরবর্তী",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "পূর্ববর্তী",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "সূরায় যান…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "সম্পূর্ণ হিসেবে চিহ্নিত করুন",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "সম্পূর্ণ",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "সূরা",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "খতমের অগ্রগতি",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "আপনার খতমের জন্য অভিনন্দন!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "আবার শুরু করুন",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "পরবর্তী সূরা স্বয়ংক্রিয়ভাবে চালান",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "সিজদা",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "এই সূরায় সিজদার আয়াত রয়েছে (আয়াতুস সিজদা)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "প্রিয়",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "আসন্ন পবিত্র দিনসমূহ",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "আজ",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "আগামীকাল",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} দিন পরে",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "কোনো আসন্ন পবিত্র দিন নেই",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "ইসলামী নববর্ষ",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "আশুরার দিন",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "মাওলিদ (নবী ﷺ-এর জন্মদিন)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "ইসরা ও মিরাজ",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "রজবের প্রথম দিন",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "লাইলাতুর রাগায়িব",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "শবে বরাত",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "রমজানের প্রথম দিন",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "লাইলাতুল কদর (শবে কদর)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "ঈদুল ফিতর",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "জিলহজের প্রথম দিন",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "তারবিয়ার দিন",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "আরাফার দিন",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "ঈদুল আজহা",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "আযান ও কুরআনের ভলিউম",
     "description": ""

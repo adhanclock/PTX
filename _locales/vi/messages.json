@@ -103,6 +103,150 @@
     "message": "Cài đặt Bù trừ & Adhan",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Qur'an",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Người đọc",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Nghe",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Tạm dừng",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Tiếp theo",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Trước",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Chuyển đến surah…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Đánh dấu đã hoàn thành",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Đã hoàn thành",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Surah",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Tiến độ khatm",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Chúc mừng bạn đã hoàn thành khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Bắt đầu lại",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Tự động phát surah tiếp theo",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajdah",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Surah này có một câu quỳ lạy (ayat as-sajdah)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Yêu thích",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Các ngày lễ sắp tới",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Hôm nay",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Ngày mai",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "sau {n} ngày",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Không có ngày lễ sắp tới",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Năm mới Hồi giáo",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Ngày Ashura",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (Sinh nhật Nhà tiên tri ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra và Mi'raj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Ngày đầu tháng Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Giữa tháng Sha'ban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Ngày đầu tháng Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Đêm Định mệnh)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Ngày đầu tháng Dhu al-Hijjah",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Ngày Tarwiyah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Ngày Arafah",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha (Lễ hiến sinh)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Âm lượng Adhan & Kinh Qur'an",
     "description": ""

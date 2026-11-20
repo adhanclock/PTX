@@ -103,6 +103,150 @@
     "message": "การตั้งค่าออฟเซ็ตและอะซาน",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "อัลกุรอาน",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "ผู้อ่าน",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "ฟัง",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "หยุดชั่วคราว",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "ถัดไป",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "ก่อนหน้า",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "ไปที่ซูเราะฮ์…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "ทำเครื่องหมายว่าอ่านจบ",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "อ่านจบแล้ว",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "ซูเราะฮ์",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "ความคืบหน้าการอ่านจบ (คอตัม)",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "ขอแสดงความยินดีที่อ่านอัลกุรอานจบ!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "เริ่มใหม่",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "เล่นซูเราะฮ์ถัดไปโดยอัตโนมัติ",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "สุญูด",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "ซูเราะฮ์นี้มีอายะฮ์สุญูด (อายะฮ์อัสสัจญ์ดะฮ์)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "รายการโปรด",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "วันสำคัญที่กำลังจะมาถึง",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "วันนี้",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "พรุ่งนี้",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "ในอีก {n} วัน",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "ไม่มีวันสำคัญที่กำลังจะมาถึง",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "ปีใหม่อิสลาม",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "วันอาชูรออ์",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "เมาลิด (วันประสูติของท่านศาสดา ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "อิสรออ์และมิอฺรอจญ์",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "วันแรกของเดือนรอญับ",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "ลัยละตุลเราะฆออิบ",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "กลางเดือนชะอฺบาน",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "วันแรกของเดือนรอมฎอน",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "ลัยละตุลก็อดร์ (คืนก็อดร์)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "อีดิลฟิตร์",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "วันแรกของเดือนซุลฮิจญะฮ์",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "วันตัรวียะฮ์",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "วันอะเราะฟะฮ์",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "อีดิลอัฎฮา",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "ระดับเสียงอะซานและอัลกุรอาน",
     "description": ""

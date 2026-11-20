@@ -103,6 +103,150 @@
     "message": "오프셋 설정 및 아잔",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "꾸란",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "낭송자",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "듣기",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "일시정지",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "다음",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "이전",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "수라로 이동…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "완료로 표시",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "완료됨",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "수라",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "하트마 진행률",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "하트마 완료를 축하드립니다!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "다시 시작",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "다음 수라 자동 재생",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "사즈다",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "이 수라에는 엎드려 절하는 구절(아야트 아스사즈다)이 있습니다",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "즐겨찾기",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "다가오는 성일",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "오늘",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "내일",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n}일 후",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "다가오는 성일이 없습니다",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "이슬람 새해",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "아슈라의 날",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "마울리드 (예언자 ﷺ 탄생일)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "이스라와 미으라즈",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "라잡월 첫째 날",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "라일라툴 라가이브",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "샤반월 중순",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "라마단월 첫째 날",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "라일라툴 까드르 (권능의 밤)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "이드 알피트르",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "둘히자월 첫째 날",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "타르위야의 날",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "아라파의 날",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "이드 알아드하 (희생제)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "아잔 및 꾸란 음량",
     "description": ""

@@ -103,6 +103,150 @@
     "message": "Настройки смещения и азаны",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Коран",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Чтец",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Слушать",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Пауза",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Следующая",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Предыдущая",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Перейти к суре…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Отметить как прочитанную",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Прочитано",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Сура",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Прогресс хатма",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Поздравляем с завершением хатма!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Начать заново",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Автоматически переходить к следующей суре",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Саджда",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "В этой суре есть аят земного поклона (аят ас-саджда)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Избранное",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Предстоящие священные дни",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Сегодня",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Завтра",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "через {n} дн.",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Нет предстоящих священных дней",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Исламский Новый год",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "День Ашура",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Мавлид (рождение Пророка ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Исра и Мирадж",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Первый день Раджаба",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Ляйлят ар-Рагаиб (Ночь желаний)",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Ночь середины Шаабана",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Первый день Рамадана",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Ляйлят аль-Кадр (Ночь предопределения)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Ид аль-Фитр (Ураза-байрам)",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Первый день Зуль-хиджа",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "День Тарвия",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "День Арафа",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Ид аль-Адха (Курбан-байрам)",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Громкость азана и Корана",
     "description": ""

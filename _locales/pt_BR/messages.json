@@ -103,6 +103,150 @@
     "message": "Configurações de Offset e Adhans",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Alcorão",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Recitador",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Ouvir",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pausar",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Seguinte",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Anterior",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Ir para a sura…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Marcar como concluída",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Concluída",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sura",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Progresso do khatm",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Parabéns pelo seu khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Recomeçar",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Continuar automaticamente na sura seguinte",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Esta sura contém um versículo de prostração (ayat as-sajda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favorito",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Próximas datas sagradas",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Hoje",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Amanhã",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "em {n} dias",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Nenhuma data sagrada próxima",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Ano Novo Islâmico",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Dia de Ashura",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (Nascimento do Profeta ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra e Miraj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Primeiro dia de Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib (Noite dos Desejos)",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Metade de Sha'ban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Primeiro dia do Ramadã",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Noite do Destino)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Primeiro dia de Dhul-Hijjah",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Dia de Tarwiyah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Dia de Arafat",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Volume do Adhan e do Alcorão",
     "description": ""

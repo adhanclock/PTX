@@ -103,6 +103,150 @@
     "message": "تنظیمات افست و اذان‌ها",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "قرآن",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "قاری",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "گوش دادن",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "توقف",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "بعدی",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "قبلی",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "رفتن به سوره…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "علامت‌گذاری به‌عنوان تکمیل‌شده",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "تکمیل‌شده",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "سوره",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "پیشرفت ختم",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "ختم قرآن بر شما مبارک!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "شروع دوباره",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "ادامهٔ خودکار با سورهٔ بعدی",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "سجده",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "این سوره دارای آیهٔ سجده است",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "مورد علاقه",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "مناسبت‌های پیش رو",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "امروز",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "فردا",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} روز دیگر",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "مناسبتی پیش رو نیست",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "سال نو هجری قمری",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "عاشورا",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "میلاد پیامبر ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "اسرا و معراج",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "نخستین روز ماه رجب",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "شب رغائب",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "نیمه شعبان",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "نخستین روز ماه رمضان",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "شب قدر",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "عید فطر",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "نخستین روز ماه ذی‌الحجه",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "روز ترویه",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "روز عرفه",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "عید قربان",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "بلندی صدای اذان و قرآن",
     "description": ""

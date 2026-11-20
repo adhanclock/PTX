@@ -103,6 +103,150 @@
     "message": "Temkin Ayarları ve Ezanlar",
     "description": ""
   },
+  "quranTitleText": {
+    "message": "Kur'an",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Okuyan",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Dinle",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Duraklat",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Sonraki",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Önceki",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Sûreye git…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Tamamlandı işaretle",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Tamamlandı",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sûre",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Hatim",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Hatminiz için tebrikler!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Yeniden başla",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Sonraki sûre ile devam et",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Secde",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Bu surede tilavet secdesi âyeti vardır",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favori",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Yaklaşan Mübarek Günler",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Bugün",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Yarın",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} gün sonra",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Yaklaşan mübarek gün yok",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Hicri Yılbaşı",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Aşure Günü",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mevlid Kandili ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "İsra ve Miraç",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Recep'in İlk Günü",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Regaib Kandili",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Berat Kandili",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Ramazan'ın İlk Günü",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Kadir Gecesi",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Ramazan Bayramı",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Zilhicce'nin İlk Günü",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Terviye Günü",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Arefe Günü",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Kurban Bayramı",
+    "description": ""
+  },
   "audioVolumeTitle": {
     "message": "Ezan ve Kur'an Ses Düzeyi",
     "description": ""
