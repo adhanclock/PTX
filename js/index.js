@@ -2047,16 +2047,22 @@ function quranMarkCurrentSurah() {
 }
 
 /* ---- render (tab open) + live refresh ---- */
+/* static tab labels. Re-run on every render (cheap): the first render can happen before the cached
+   appData.i18n is available (e.g. popup opened mid-playback), which left the bare keys on screen. */
+function quranSetLabels() {
+    quranSetText('quranPickerTitle', quranT('reciter'));
+    quranSetText('quranSurahPickerTitle', quranT('surah'));
+    quranSetText('quranKhatmTitle', quranT('progress'));
+    quranSetText('quranCongratsText', quranT('congrats'));
+    quranSetText('quranKhatmReset', quranT('reset'));
+    quranSetText('quranAutoContinueLabel', quranT('autoContinue'));
+}
+
 function renderQuranPlayer() {
     if (!document.getElementById('quranTab')) return;
     if (!quranBuilt) {
         quranBuildPickers();
-        quranSetText('quranPickerTitle', quranT('reciter'));
-        quranSetText('quranSurahPickerTitle', quranT('surah'));
-        quranSetText('quranKhatmTitle', quranT('progress'));
-        quranSetText('quranCongratsText', quranT('congrats'));
-        quranSetText('quranKhatmReset', quranT('reset'));
-        quranSetText('quranAutoContinueLabel', quranT('autoContinue'));
+        quranSetLabels();
         const sajdaBadge = document.getElementById('quranSajdaBadge');
         if (sajdaBadge) sajdaBadge.title = quranT('sajdaTip');
         quranBuilt = true;
@@ -2064,6 +2070,8 @@ function renderQuranPlayer() {
     quranCloseReciterPicker();
     quranCloseSurahPicker();
     chrome.storage.local.get(['quranState', 'quranCompleted', 'appData'], (r) => {
+        if ((!appData || !appData.i18n) && r.appData && r.appData.i18n) appData = r.appData;
+        quranSetLabels();
         quranCompletedSet = new Set(r.quranCompleted || []);
         const sq = (r.appData && r.appData.settings && r.appData.settings.quran) || {};
         quranFavReciters = new Set(Array.isArray(sq.favoriteReciters) ? sq.favoriteReciters : []);
