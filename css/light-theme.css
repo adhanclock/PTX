@@ -1,20 +1,38 @@
 /* Light theme. The base stylesheet (smart-azan-clock.css) is the dark theme; everything here only
    applies when <html data-theme="light"> (set by js/theme.js from the saved choice). The Salawat tab
-   and the Qur'an khatm-congratulations overlay keep their own emerald / gold look in both themes. */
+   and the Qur'an khatm-congratulations overlay have their own light sections below. */
 
-html[data-theme="light"] { --surface: #f4f6f8; }   /* the one panel colour: card, header, home tab, pickers */
-html[data-theme="light"] body { background-color: #e9ecef; }
+/* the whole light palette: true greys (no blue cast) and a charcoal accent. No blue and no gold in
+   light mode. Use these, not new hex values: the theme read as awkward when it had a dozen
+   near-identical greys and fifteen text colours. */
+html[data-theme="light"] {
+    --lt-page: #ededed;          /* behind the card */
+    --surface: #ffffff;          /* the one panel colour: card, header, home tab, pickers */
+    --lt-inset: #f6f6f6;         /* boxes inside the panel: rows, cards, calendar days, highlights */
+    --lt-hover: #ededed;         /* hover / selected fills and recessed bars */
+    --lt-line: #e4e4e4;          /* hairlines and slider / scrollbar tracks */
+    --lt-line-strong: #c8c8c8;   /* hover borders, off switches, checkboxes, scrollbar thumbs */
+    --lt-ink: #1f1f1f;           /* text */
+    --lt-muted: #616161;         /* secondary text */
+    --lt-faint: #8f8f8f;         /* disabled / out-of-month text, ornament rules */
+    --lt-accent: #2b2b2b;        /* the one accent: charcoal, no blue (white on it is 14:1) */
+    --lt-accent-hover: #454545;
+    --lt-accent-ink: #1f1f1f;    /* accent-coloured text on the tint */
+    --lt-accent-tint: #ececec;
+    --lt-accent-soft: #b5b5b5;
+}
+html[data-theme="light"] body { background-color: var(--lt-page); }
 
 /* ---- card + text ---- */
-html[data-theme="light"] #topCard { background-color: var(--surface) !important; color: #343a40 !important; }
-html[data-theme="light"] #topCard .text-light:not(.badge):not(.btn) { color: #212529 !important; }
-html[data-theme="light"] #topCard > .card-header { background-color: var(--surface); border-bottom-color: #d0d6dc; }
-html[data-theme="light"] .badge { --bs-badge-color: #212529; }
+html[data-theme="light"] #topCard { background-color: var(--surface) !important; color: var(--lt-ink) !important; }
+html[data-theme="light"] #topCard .text-light:not(.badge):not(.btn) { color: var(--lt-ink) !important; }
+html[data-theme="light"] #topCard > .card-header { background-color: var(--surface); border-bottom-color: var(--lt-line); }
+html[data-theme="light"] .badge { --bs-badge-color: var(--lt-ink); }
 html[data-theme="light"] .badge.text-light, html[data-theme="light"] .badge.bg-danger,
 html[data-theme="light"] .badge.bg-success, html[data-theme="light"] .badge.bg-primary { color: #fff; }
-html[data-theme="light"] .badge.bg-light { color: #212529; background-color: #fff !important; box-shadow: inset 0 0 0 1px #ced4da; }   /* hairlines are inset shadows: a real border would make light mode taller than dark */
-html[data-theme="light"] .csb::-webkit-scrollbar-track { background: #e3e7eb; }
-html[data-theme="light"] .csb::-webkit-scrollbar-thumb { background: #adb5bd; }
+html[data-theme="light"] .badge.bg-light { color: var(--lt-ink); background-color: var(--lt-inset) !important; box-shadow: inset 0 0 0 1px var(--lt-line); }   /* hairlines are inset shadows: a real border would make light mode taller than dark */
+html[data-theme="light"] .csb::-webkit-scrollbar-track { background: var(--lt-line); }
+html[data-theme="light"] .csb::-webkit-scrollbar-thumb { background: var(--lt-line-strong); }
 
 /* ---- icons / clock face: the white glyphs and silver clock are inverted; hue-rotate puts the
    accent colours (gold, red, green) back on their original hue ---- */
@@ -23,8 +41,8 @@ html[data-theme="light"] #clock,
 html[data-theme="light"] .adhan-on, html[data-theme="light"] .adhan-off,
 html[data-theme="light"] img[src$="mic.svg"],   /* per-vakit mics on the offsets page */
 html[data-theme="light"] #audioVolumeIcon { filter: invert(0.7) hue-rotate(180deg); }
-html[data-theme="light"] .menu-div:hover { background-color: #d0d6dc; }
-html[data-theme="light"] .menu-div.bg-secondary { background-color: #e4e8ec !important; }
+html[data-theme="light"] .menu-div:hover { background-color: var(--lt-hover); }
+html[data-theme="light"] .menu-div.bg-secondary { background-color: var(--lt-hover) !important; }
 
 /* ---- surfaces ---- */
 html[data-theme="light"] .btn-darkish, html[data-theme="light"] .badge-darkish,
@@ -32,24 +50,24 @@ html[data-theme="light"] .bg-darkish,
 html[data-theme="light"] #alarms-tabContent,
 html[data-theme="light"] .alarm-back-btn,
 html[data-theme="light"] #alarms-tab .nav-link,
-html[data-theme="light"] .cal-title:hover { background-color: #dde1e5; }
-html[data-theme="light"] .btn-darkish { color: #212529; }
+html[data-theme="light"] .cal-title:hover { background-color: var(--lt-hover); }
+html[data-theme="light"] .btn-darkish { color: var(--lt-ink); }
 html[data-theme="light"] .alarm-item, html[data-theme="light"] .cal-day,
-html[data-theme="light"] .cal-holyday-item { background-color: #e6e9ec; }
+html[data-theme="light"] .cal-holyday-item { background-color: var(--lt-inset); }
 html[data-theme="light"] .alarm-item:hover,
 html[data-theme="light"] .alarm-back-btn:hover,
-html[data-theme="light"] #alarms-tab .nav-link:hover { background-color: #d3d8dd; }
+html[data-theme="light"] #alarms-tab .nav-link:hover { background-color: var(--lt-hover); }
 html[data-theme="light"] .cal-day.other-month { background-color: transparent; }
 html[data-theme="light"] #audioPlayerDiv, html[data-theme="light"] .quran-picker { background-color: var(--surface); }
-html[data-theme="light"] .offsetDecrease:disabled, html[data-theme="light"] .offsetIncrease:disabled { background-color: #adb5bd; }
-html[data-theme="light"] .offsetCurrentVakit span { color: #8a6d00; }
-html[data-theme="light"] .voff { border-left-color: #adb5bd; }
+html[data-theme="light"] .offsetDecrease:disabled, html[data-theme="light"] .offsetIncrease:disabled { background-color: var(--lt-line-strong); }
+html[data-theme="light"] .offsetCurrentVakit span { color: var(--lt-accent-ink); }
+html[data-theme="light"] .voff { border-left-color: var(--lt-line-strong); }
 
 /* ---- text colours ---- */
 html[data-theme="light"] .alarms-header-title, html[data-theme="light"] .alarm-item-name,
 html[data-theme="light"] .cal-nav-btn, html[data-theme="light"] .cal-title .cal-title-greg,
 html[data-theme="light"] .cal-day .cal-greg, html[data-theme="light"] .cal-holyday-name, html[data-theme="light"] .quran-picker-item,
-html[data-theme="light"] .quran-srow-name { color: #212529; }
+html[data-theme="light"] .quran-srow-name { color: var(--lt-ink); }
 html[data-theme="light"] .alarm-tip, html[data-theme="light"] .alarm-back-btn,
 html[data-theme="light"] #alarms-tab .nav-link,
 html[data-theme="light"] .cal-weekdays > div, html[data-theme="light"] .cal-day .cal-hijri,
@@ -59,238 +77,237 @@ html[data-theme="light"] .quran-picker-head span, html[data-theme="light"] .qura
 html[data-theme="light"] .quran-picker-close, html[data-theme="light"] .quran-srow-num,
 html[data-theme="light"] .quran-srow-ar, html[data-theme="light"] .quran-time,
 html[data-theme="light"] .quran-khatm-head, html[data-theme="light"] .quran-auto-toggle,
-html[data-theme="light"] .quran-reciter-fav { color: #5a626a; }, html[data-theme="light"] .cal-holyday-greg,
+html[data-theme="light"] .quran-reciter-fav { color: var(--lt-muted); }
+html[data-theme="light"] .cal-holyday-greg,
 html[data-theme="light"] .quran-nav-btn, html[data-theme="light"] .quran-skip,
-html[data-theme="light"] .quran-auto-toggle[aria-checked="true"] { color: #343a40; }
+html[data-theme="light"] .quran-auto-toggle[aria-checked="true"] { color: var(--lt-ink); }
 html[data-theme="light"] .alarm-back-btn:hover, html[data-theme="light"] #alarms-tab .nav-link:hover, html[data-theme="light"] .quran-nav-btn:hover,
 html[data-theme="light"] .quran-skip:hover, html[data-theme="light"] .quran-picker-close:hover,
-html[data-theme="light"] .quran-auto-toggle:hover { color: #000; }
-html[data-theme="light"] .cal-day.other-month .cal-greg { color: #9aa1a8; }
-html[data-theme="light"] .cal-day.other-month .cal-hijri { color: #b4bac0; }
-html[data-theme="light"] .cal-holyday-greg::after { color: #9aa1a8; }
+html[data-theme="light"] .quran-auto-toggle:hover { color: var(--lt-ink); }
+html[data-theme="light"] .cal-day.other-month .cal-greg { color: var(--lt-faint); }
+html[data-theme="light"] .cal-day.other-month .cal-hijri { color: var(--lt-faint); }
+html[data-theme="light"] .cal-holyday-greg::after { color: var(--lt-faint); }
 html[data-theme="light"] .cal-title .cal-title-hijri, html[data-theme="light"] .cal-hijri-month-start .cal-hijri,
-html[data-theme="light"] .cal-day.cal-hijri-month-start .cal-hijri { color: #a06d00; }
-html[data-theme="light"] .alarm-tip { background-color: rgba(212, 175, 55, 0.14); }
-html[data-theme="light"] .alarm-tip-hr { border-top-color: rgba(0, 0, 0, 0.12); }
-html[data-theme="light"] #alarms-tab #add-alarm-tab.active { color: #000; background-color: #ffc107; }
+html[data-theme="light"] .cal-day.cal-hijri-month-start .cal-hijri { color: var(--lt-accent); }
+html[data-theme="light"] .alarm-tip-hr { border-top-color: var(--lt-line); }
 html[data-theme="light"] #alarms-tab #add-nafl-tab.active { color: #fff; background-color: #5a9e7a; }
 
 /* ---- alarm time pills ---- */
-html[data-theme="light"] .alarm-time { color: #8a5d00; }
 html[data-theme="light"] .alarm-time.nafl-time { color: #2f6e4d; }
-html[data-theme="light"] .alarm-time.alarm-time-off { color: #5a626a; background-color: rgba(0, 0, 0, 0.04); border-color: rgba(0, 0, 0, 0.15); }
-html[data-theme="light"] .alarm-time-sub { color: #343a40; }
-html[data-theme="light"] .alarm-time-off .alarm-time-sub { color: #6c757d; }
-html[data-theme="light"] .alarm-item-remove { background-color: rgba(0, 0, 0, 0.08); color: #5a626a; }
+html[data-theme="light"] .alarm-time.alarm-time-off { color: var(--lt-muted); background-color: rgba(0, 0, 0, 0.04); border-color: var(--lt-line); }
+html[data-theme="light"] .alarm-time-sub { color: var(--lt-ink); }
+html[data-theme="light"] .alarm-time-off .alarm-time-sub { color: var(--lt-muted); }
+html[data-theme="light"] .alarm-item-remove { background-color: rgba(0, 0, 0, 0.08); color: var(--lt-muted); }
 html[data-theme="light"] .alarm-item-remove:hover, html[data-theme="light"] .alarm-item-remove:focus-visible { background-color: #dc3545; color: #fff; }
 
 /* ---- calendar ---- */
-html[data-theme="light"] .cal-day.today { background-color: #dce8f4; box-shadow: inset 0 0 0 1.5px #6a97c9; }
-html[data-theme="light"] .cal-day.today .cal-greg { color: #0a2f55; }
-html[data-theme="light"] .cal-day.holyday.other-month .cal-dot { background-color: #d9c27a; }
-html[data-theme="light"] .cal-upcoming-title { border-bottom-color: rgba(0, 0, 0, 0.1); }
+html[data-theme="light"] .cal-day.today { background-color: var(--lt-accent-tint); box-shadow: inset 0 0 0 1.5px var(--lt-accent); }
+html[data-theme="light"] .cal-day.today .cal-greg { color: var(--lt-accent-ink); }
+html[data-theme="light"] .cal-upcoming-title { border-bottom-color: var(--lt-line); }
 html[data-theme="light"] .cal-holyday-item.is-soon { background-color: rgba(255, 193, 7, 0.2); }
 html[data-theme="light"] .cal-holyday-remaining.remaining-today { color: #fff; }
 
 /* ---- notices ---- */
-html[data-theme="light"] #calcAngleNoticeBar { background-color: #e3eefc; color: #212529; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18); }
-html[data-theme="light"] #calcAngleNoticeClose { color: #212529; }
+html[data-theme="light"] #calcAngleNoticeBar { background-color: var(--lt-accent-tint); color: var(--lt-ink); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18); }
+html[data-theme="light"] #calcAngleNoticeClose { color: var(--lt-ink); }
 
 /* ---- Qur'an tab ---- */
 html[data-theme="light"] .quran-playback, html[data-theme="light"] .quran-display,
 html[data-theme="light"] .quran-khatm, html[data-theme="light"] .quran-auto-toggle {
-    background: rgba(0, 0, 0, 0.025); border-color: rgba(0, 0, 0, 0.1);
+    background: rgba(0, 0, 0, 0.025); border-color: var(--lt-line);
 }
-html[data-theme="light"] .quran-auto-toggle:hover { border-color: rgba(0, 0, 0, 0.2); }
-html[data-theme="light"] .quran-transport, html[data-theme="light"] .quran-khatm-bar { background: #e6e9ec; border-color: #c9cfd5; }
-html[data-theme="light"] .quran-progress::-webkit-slider-runnable-track { border-color: #c9cfd5; background: linear-gradient(#3aa862, #2c8a4f) 0 / var(--quran-pct, 0%) 100% no-repeat, #dde1e5; }
-html[data-theme="light"] .volume-range::-webkit-slider-runnable-track { border-color: #c9cfd5; background: linear-gradient(#86aed9, #6a97c9) 0 / var(--vol-pct, 0%) 100% no-repeat, #dde1e5; }
-html[data-theme="light"] .quran-switch { background: #b6bdc4; }
+html[data-theme="light"] .quran-auto-toggle:hover { border-color: var(--lt-line-strong); }
+html[data-theme="light"] .quran-transport, html[data-theme="light"] .quran-khatm-bar { background: var(--lt-inset); border-color: var(--lt-line); }
+html[data-theme="light"] .quran-progress::-webkit-slider-runnable-track { border-color: var(--lt-line); background: linear-gradient(#3aa862, #2c8a4f) 0 / var(--quran-pct, 0%) 100% no-repeat, var(--lt-line); }
+html[data-theme="light"] .volume-range::-webkit-slider-runnable-track { border-color: var(--lt-line); background: linear-gradient(var(--lt-accent), var(--lt-accent)) 0 / var(--vol-pct, 0%) 100% no-repeat, var(--lt-line); }
+html[data-theme="light"] .quran-switch { background: var(--lt-line-strong); }
 html[data-theme="light"] .quran-switch-knob { background: #fff; }
-html[data-theme="light"] #quranKhatmBar .surah.unread rect { fill: #c3c9d0; }
+html[data-theme="light"] #quranKhatmBar .surah.unread rect { fill: var(--lt-line-strong); }
 html[data-theme="light"] .quran-disp-nav { filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2)); }
 
-/* the gold-on-dark text needs a deeper gold on a light page */
+/* the dark theme's gold captions, mics and rules are plain greys in light: no gold in light mode */
 html[data-theme="light"] .quran-surah-number, html[data-theme="light"] .quran-sajda-mark,
-html[data-theme="light"] .quran-srow-sajda, html[data-theme="light"] .quran-reciter-btn { color: #5f676f; }
-html[data-theme="light"] .quran-mic { color: #5f676f; }
-html[data-theme="light"] .quran-reciter-name { color: #495057; }
-html[data-theme="light"] .quran-reciter-btn:hover .quran-mic, html[data-theme="light"] .quran-reciter-btn:hover .quran-reciter-name { color: #212529; }
+html[data-theme="light"] .quran-srow-sajda, html[data-theme="light"] .quran-reciter-btn { color: var(--lt-muted); }
+html[data-theme="light"] .quran-mic { color: var(--lt-muted); }
+html[data-theme="light"] .quran-reciter-name { color: var(--lt-muted); }
+html[data-theme="light"] .quran-reciter-btn:hover .quran-mic, html[data-theme="light"] .quran-reciter-btn:hover .quran-reciter-name { color: var(--lt-ink); }
 html[data-theme="light"] .quran-surah-number::before, html[data-theme="light"] .quran-surah-number::after,
-html[data-theme="light"] .quran-check-center::before, html[data-theme="light"] .quran-check-center::after { background: #8a929a; }
-html[data-theme="light"] .quran-name-check { border-color: #8a929a; }
-html[data-theme="light"] .quran-surah-caption::before, html[data-theme="light"] .quran-check-row::before { background: linear-gradient(to right, transparent, #8a929a); }
-html[data-theme="light"] .quran-surah-caption::after, html[data-theme="light"] .quran-check-row::after { background: linear-gradient(to left, transparent, #8a929a); }
-html[data-theme="light"] .quran-surah-name, html[data-theme="light"] .quran-surah-arabic {
-    background: linear-gradient(180deg, #b8860b 0%, #8a6410 55%, #6b4c08 100%);
-    background-clip: text; -webkit-background-clip: text; color: #8a6410;
-}
+html[data-theme="light"] .quran-check-center::before, html[data-theme="light"] .quran-check-center::after { background: var(--lt-faint); }
+/* the completion circle: grey ring when not done. :not() keeps this off the done / hover states,
+   whose green would otherwise lose to this rule's higher specificity */
+html[data-theme="light"] .quran-name-check:not(.done):not(:hover) { border-color: var(--lt-faint); background: transparent; }
+html[data-theme="light"] .quran-surah-caption::before, html[data-theme="light"] .quran-check-row::before { background: linear-gradient(to right, transparent, var(--lt-faint)); }
+html[data-theme="light"] .quran-surah-caption::after, html[data-theme="light"] .quran-check-row::after { background: linear-gradient(to left, transparent, var(--lt-faint)); }
 html[data-theme="light"] .quran-surah-arabic { filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.12)); }
-html[data-theme="light"] .quran-reciter-fav.faved { color: #c28a00; }
+html[data-theme="light"] .quran-reciter-fav.faved { color: var(--lt-accent); }
 
 /* pickers (surah / reciter lists) */
 html[data-theme="light"] .quran-picker-head, html[data-theme="light"] .quran-picker-item,
-html[data-theme="light"] .quran-srow { border-bottom-color: #d3d8dd; }
-html[data-theme="light"] .quran-picker-item:hover, html[data-theme="light"] .quran-srow:hover { background: #e3e7eb; }
+html[data-theme="light"] .quran-srow { border-bottom-color: var(--lt-line); }
+html[data-theme="light"] .quran-picker-item:hover, html[data-theme="light"] .quran-srow:hover { background: var(--lt-hover); }
 html[data-theme="light"] .quran-picker-item.current { background: #cdebd8; }
-html[data-theme="light"] .quran-srow.current { background: #dbe9f3; }
-html[data-theme="light"] .quran-srow-check { border-color: #b6bdc4; }
+html[data-theme="light"] .quran-srow.current { background: var(--lt-accent-tint); }
+html[data-theme="light"] .quran-srow-check { border-color: var(--lt-line-strong); }
 html[data-theme="light"] .quran-srow-check.done { border-color: #22c55e; }
 
 
 
-/* Qur'an surah header: a warm parchment panel, and deeper gold chevrons (the pale dark-mode gold vanishes on light) */
-html[data-theme="light"] .quran-display { background: #ffffff; border-color: rgba(0, 0, 0, 0.14); }
-html[data-theme="light"] .quran-reciter-btn { background: rgba(0, 0, 0, 0.04); border-color: rgba(0, 0, 0, 0.14); }
-html[data-theme="light"] #quranDispPrevBtn stop:nth-child(1), html[data-theme="light"] #quranDispNextBtn stop:nth-child(1) { stop-color: #868e96; }
-html[data-theme="light"] #quranDispPrevBtn stop:nth-child(2), html[data-theme="light"] #quranDispNextBtn stop:nth-child(2) { stop-color: #5f676f; }
-html[data-theme="light"] #quranDispPrevBtn stop:nth-child(3), html[data-theme="light"] #quranDispNextBtn stop:nth-child(3) { stop-color: #3f464d; }
+/* Qur'an surah header: an inset panel and grey chevrons instead of the dark theme's gold */
+html[data-theme="light"] .quran-display { background: var(--lt-inset); border-color: var(--lt-line); }
+html[data-theme="light"] .quran-reciter-btn { background: rgba(0, 0, 0, 0.04); border-color: var(--lt-line); }
+html[data-theme="light"] .quran-reciter-btn:hover { background: rgba(0, 0, 0, 0.07); border-color: var(--lt-line-strong); }
+html[data-theme="light"] .quran-disp-prev:hover, html[data-theme="light"] .quran-disp-next:hover { filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.3)); }
+/* the player's faint bottom glow is gold in dark: drop it (the layer count must match the base rule) */
+html[data-theme="light"] .quran-player {
+    background-image: radial-gradient(130% 55% at 50% -5%, rgba(34, 197, 94, 0.06), transparent 60%), none, url("../images/quran-pattern.svg");
+}
+html[data-theme="light"] #quranDispPrevBtn stop:nth-child(1), html[data-theme="light"] #quranDispNextBtn stop:nth-child(1) { stop-color: #8f8f8f; }
+html[data-theme="light"] #quranDispPrevBtn stop:nth-child(2), html[data-theme="light"] #quranDispNextBtn stop:nth-child(2) { stop-color: #616161; }
+html[data-theme="light"] #quranDispPrevBtn stop:nth-child(3), html[data-theme="light"] #quranDispNextBtn stop:nth-child(3) { stop-color: #404040; }
 html[data-theme="light"] #quranDispPrevBtn:hover, html[data-theme="light"] #quranDispNextBtn:hover { filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.3)); }
 html[data-theme="light"] #quranDispPrevBtn:disabled, html[data-theme="light"] #quranDispNextBtn:disabled { filter: none; opacity: 0.35; }
 
 /* same parchment treatment for the other Qur'an containers */
 html[data-theme="light"] .quran-playback, html[data-theme="light"] .quran-khatm,
-html[data-theme="light"] .quran-auto-toggle { background: #ffffff; border-color: rgba(0, 0, 0, 0.14); }
-html[data-theme="light"] .quran-auto-toggle:hover { border-color: rgba(0, 0, 0, 0.28); }
-html[data-theme="light"] .quran-transport, html[data-theme="light"] .quran-khatm-bar { background: #eef0f2; border-color: rgba(0, 0, 0, 0.14); }
-html[data-theme="light"] .quran-progress::-webkit-slider-runnable-track { border-color: rgba(0, 0, 0, 0.14); background: linear-gradient(#3aa862, #2c8a4f) 0 / var(--quran-pct, 0%) 100% no-repeat, #dde1e5; }
-html[data-theme="light"] .volume-range::-webkit-slider-runnable-track { border-color: rgba(0, 0, 0, 0.14); background: linear-gradient(#86aed9, #6a97c9) 0 / var(--vol-pct, 0%) 100% no-repeat, #dde1e5; }
-html[data-theme="light"] #quranKhatmBar .surah.unread rect { fill: #c3c9d0; }
-html[data-theme="light"] .quran-switch { background: #b9c0c7; }
+html[data-theme="light"] .quran-auto-toggle { background: var(--lt-inset); border-color: var(--lt-line); }
+html[data-theme="light"] .quran-auto-toggle:hover { border-color: var(--lt-line-strong); }
+html[data-theme="light"] .quran-transport, html[data-theme="light"] .quran-khatm-bar { background: var(--lt-hover); border-color: var(--lt-line); }
+html[data-theme="light"] .quran-progress::-webkit-slider-runnable-track { border-color: var(--lt-line); background: linear-gradient(#3aa862, #2c8a4f) 0 / var(--quran-pct, 0%) 100% no-repeat, var(--lt-line); }
+html[data-theme="light"] .volume-range::-webkit-slider-runnable-track { border-color: var(--lt-line); background: linear-gradient(var(--lt-accent), var(--lt-accent)) 0 / var(--vol-pct, 0%) 100% no-repeat, var(--lt-line); }
+html[data-theme="light"] #quranKhatmBar .surah.unread rect { fill: var(--lt-line-strong); }
+html[data-theme="light"] .quran-switch { background: var(--lt-line-strong); }
 
 /* offsets page: the current-vakit marker (.border-light) is near-white, invisible on a light surface */
-html[data-theme="light"] #adhanOffsetSettings .border-start.border-light { border-color: #8a949e !important; }
+html[data-theme="light"] #adhanOffsetSettings .border-start.border-light { border-color: var(--lt-faint) !important; }
 
 /* soften the near-black bits: slate instead of ink */
-html[data-theme="light"] #topCard .text-dark { color: #343a40 !important; }
+html[data-theme="light"] #topCard .text-dark { color: var(--lt-ink) !important; }
 
-/* mute the saturated blues */
-html[data-theme="light"] .btn-primary { --bs-btn-bg: #6a97c9; --bs-btn-border-color: #6a97c9; --bs-btn-hover-bg: #5885b8; --bs-btn-hover-border-color: #5885b8; --bs-btn-active-bg: #5885b8; --bs-btn-active-border-color: #5885b8; --bs-btn-disabled-bg: #6a97c9; --bs-btn-disabled-border-color: #6a97c9; --bs-btn-focus-shadow-rgb: 106, 151, 201; }
-html[data-theme="light"] .offadj.currentVakit { background-color: #6a97c9 !important; }
-html[data-theme="light"] .px-switch.on { background: #6a97c9; }
-html[data-theme="light"] .von { border-left-color: #6a97c9; }
-html[data-theme="light"] .custom-tooltip { --bs-tooltip-bg: #6a97c9; }
-html[data-theme="light"] .volume-range::-webkit-slider-thumb { background: #4a82c0; border-color: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 1px 3px rgba(0, 0, 0, 0.3); }
-html[data-theme="light"] .volume-range:hover::-webkit-slider-thumb, html[data-theme="light"] .volume-range:focus::-webkit-slider-thumb { background: #3871ad; }
-html[data-theme="light"] #calcAngleNoticeBar { border-color: #6a97c9; }
-html[data-theme="light"] .badge.bg-primary { background-color: #6a97c9 !important; }
+/* the Bootstrap blues become the charcoal accent */
+html[data-theme="light"] .btn-primary { --bs-btn-bg: var(--lt-accent); --bs-btn-border-color: var(--lt-accent); --bs-btn-hover-bg: var(--lt-accent-hover); --bs-btn-hover-border-color: var(--lt-accent-hover); --bs-btn-active-bg: var(--lt-accent-hover); --bs-btn-active-border-color: var(--lt-accent-hover); --bs-btn-disabled-bg: var(--lt-accent); --bs-btn-disabled-border-color: var(--lt-accent); --bs-btn-focus-shadow-rgb: 43, 43, 43; }
+html[data-theme="light"] .offadj.currentVakit { background-color: var(--lt-accent) !important; }
+html[data-theme="light"] .px-switch.on { background: var(--lt-accent); }
+html[data-theme="light"] .von { border-left-color: var(--lt-accent); }
+html[data-theme="light"] .custom-tooltip { --bs-tooltip-bg: var(--lt-accent); }
+html[data-theme="light"] .volume-range::-webkit-slider-thumb { background: var(--lt-accent-hover); border-color: var(--lt-inset); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 1px 3px rgba(0, 0, 0, 0.3); }
+html[data-theme="light"] .volume-range:hover::-webkit-slider-thumb, html[data-theme="light"] .volume-range:focus::-webkit-slider-thumb { background: var(--lt-accent-hover); }
+html[data-theme="light"] #calcAngleNoticeBar { border-color: var(--lt-accent); }
+html[data-theme="light"] .badge.bg-primary { background-color: var(--lt-accent) !important; }
 
-/* ---- Salawat tab: a sage-and-parchment page with deep green text and antique gold ---- */
-html[data-theme="light"] #topCard.salawat-active > .card-header { background: linear-gradient(180deg, #e9ecef, #dee2e6) !important; border-bottom: 1px solid rgba(0, 0, 0, 0.18); }
+/* ---- Salawat tab: a pale page with deep green Arabic and grey details ---- */
+html[data-theme="light"] #topCard.salawat-active > .card-header { background: linear-gradient(180deg, var(--lt-hover), var(--lt-line)) !important; border-bottom: 1px solid var(--lt-line-strong); }
 html[data-theme="light"] #topCard.salawat-active .menu-div:hover { background-color: rgba(0, 0, 0, 0.1); }
 html[data-theme="light"] #salawatTab::before {
     background-image:
         radial-gradient(120% 45% at 50% -8%, rgba(255, 255, 255, 0.7), transparent 65%),
         radial-gradient(110% 40% at 50% 108%, rgba(0, 0, 0, 0.04), transparent 65%),
         url("../images/salawat-pattern.svg"),
-        linear-gradient(180deg, #f8f9fa 0%, #eef0f2 50%, #e3e7eb 100%);
+        linear-gradient(180deg, var(--lt-inset) 0%, var(--lt-hover) 50%, var(--lt-line) 100%);
 }
 html[data-theme="light"] #salawatTab::after { opacity: 0.1; }
 html[data-theme="light"] .salawat-card {
-    border-color: rgba(0, 0, 0, 0.3);
+    border-color: var(--lt-line-strong);
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(250, 251, 252, 0.98));
 }
-html[data-theme="light"] .salawat-asma-row, html[data-theme="light"] .salawat-foot { border-color: rgba(0, 0, 0, 0.18); }
-html[data-theme="light"] .salawat-asma-row .quran-disp-nav { background: linear-gradient(135deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.03)); border-color: rgba(0, 0, 0, 0.22); }
+html[data-theme="light"] .salawat-asma-row, html[data-theme="light"] .salawat-foot { border-color: var(--lt-line-strong); }
+html[data-theme="light"] .salawat-asma-row .quran-disp-nav { background: linear-gradient(135deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.03)); border-color: var(--lt-line-strong); }
 html[data-theme="light"] .salawat-asma-row .quran-disp-next { background: linear-gradient(225deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.03)); }
 html[data-theme="light"] .salawat-arabic { color: #1f3d2b; text-shadow: none; }
-html[data-theme="light"] .salawat-status { color: #6b7075; }
-html[data-theme="light"] .salawat-asma-name + .salawat-asma-name { border-left-color: rgba(0, 0, 0, 0.18); }
-html[data-theme="light"] .salawat-asma-ar { background: none; -webkit-text-fill-color: currentColor; color: #343a40; }
-html[data-theme="light"] .salawat-asma-en { color: #5f6368; }
-html[data-theme="light"] .salawat-asma-title, html[data-theme="light"] .salawat-asma-tr { color: #495057; }
-html[data-theme="light"] .salawat-nav-btn { background: rgba(0, 0, 0, 0.04); border-color: rgba(0, 0, 0, 0.18); color: #495057; }
-html[data-theme="light"] .salawat-nav-btn:hover:not(:disabled) { background: rgba(0, 0, 0, 0.1); color: #212529; }
-html[data-theme="light"] .salawat-toggle.on { background: rgba(0, 0, 0, 0.1); border-color: rgba(0, 0, 0, 0.3); }
+html[data-theme="light"] .salawat-status { color: var(--lt-muted); }
+html[data-theme="light"] .salawat-asma-name + .salawat-asma-name { border-left-color: var(--lt-line-strong); }
+html[data-theme="light"] .salawat-asma-ar { background: none; -webkit-text-fill-color: currentColor; color: var(--lt-ink); }
+html[data-theme="light"] .salawat-asma-en { color: var(--lt-muted); }
+html[data-theme="light"] .salawat-asma-title, html[data-theme="light"] .salawat-asma-tr { color: var(--lt-muted); }
+html[data-theme="light"] .salawat-nav-btn { background: rgba(0, 0, 0, 0.04); border-color: var(--lt-line-strong); color: var(--lt-muted); }
+html[data-theme="light"] .salawat-nav-btn:hover:not(:disabled) { background: rgba(0, 0, 0, 0.1); color: var(--lt-ink); }
+html[data-theme="light"] .salawat-toggle.on { background: rgba(0, 0, 0, 0.1); border-color: var(--lt-line-strong); }
 html[data-theme="light"] #salawatTab .salawat-scroll::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.06); }
-html[data-theme="light"] #salawatTab .salawat-scroll::-webkit-scrollbar-thumb { background: #adb5bd; }
-html[data-theme="light"] #salawatTab .salawat-translit { color: #555a5f; }
-html[data-theme="light"] #salawatTab .salawat-en { color: #3d4349; }
-html[data-theme="light"] #salawatTab .salawat-status { color: #6b7075; }
+html[data-theme="light"] #salawatTab .salawat-scroll::-webkit-scrollbar-thumb { background: var(--lt-line-strong); }
+html[data-theme="light"] #salawatTab .salawat-translit { color: var(--lt-muted); }
+html[data-theme="light"] #salawatTab .salawat-en { color: var(--lt-ink); }
+html[data-theme="light"] #salawatTab .salawat-status { color: var(--lt-muted); }
 
-/* surah names: plain solid ink-gold instead of the gradient + glow, which looks muddy on light */
+/* surah names: plain solid ink instead of the dark theme's gold gradient + glow */
 html[data-theme="light"] .quran-surah-name, html[data-theme="light"] .quran-surah-arabic {
-    background: none; -webkit-text-fill-color: currentColor; color: #343a40; filter: none; text-shadow: none;
+    background: none; -webkit-text-fill-color: currentColor; color: var(--lt-ink); filter: none; text-shadow: none;
 }
 
 /* remaining-time box: its inline colour is whitesmoke-on-gray (the red last-hour state is left alone) */
 
-/* clock face: lines match the remaining-time text (#343a40) */
+/* clock face: lines close to the text colour (--lt-ink) */
 html[data-theme="light"] #clock { filter: invert(0.82) hue-rotate(180deg); }
 
-/* salawat chevrons: deeper gold arrows on a stronger quarter-circle */
-html[data-theme="light"] .salawat-arrow stop:nth-child(1) { stop-color: #868e96; }
-html[data-theme="light"] .salawat-arrow stop:nth-child(2) { stop-color: #5f676f; }
-html[data-theme="light"] .salawat-arrow stop:nth-child(3) { stop-color: #3f464d; }
-html[data-theme="light"] .salawat-asma-row .quran-disp-nav { background: linear-gradient(135deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.05)); border-color: rgba(0, 0, 0, 0.3); }
+/* salawat chevrons: grey arrows on a stronger quarter-circle */
+html[data-theme="light"] .salawat-arrow stop:nth-child(1) { stop-color: #8f8f8f; }
+html[data-theme="light"] .salawat-arrow stop:nth-child(2) { stop-color: #616161; }
+html[data-theme="light"] .salawat-arrow stop:nth-child(3) { stop-color: #404040; }
+html[data-theme="light"] .salawat-asma-row .quran-disp-nav { background: linear-gradient(135deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.05)); border-color: var(--lt-line-strong); }
 html[data-theme="light"] .salawat-asma-row .quran-disp-next { background: linear-gradient(225deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.05)); }
 
 /* the offsets-page volume slider shares .volume-range with the Qur'an one: keep its track neutral grey, not parchment */
 html[data-theme="light"] #adhanOffsetSettings .volume-range::-webkit-slider-runnable-track {
-    border-color: #c0c7ce; background: linear-gradient(#86aed9, #6a97c9) 0 / var(--vol-pct, 0%) 100% no-repeat, #cfd5db;
+    border-color: var(--lt-line-strong); background: linear-gradient(var(--lt-accent), var(--lt-accent)) 0 / var(--vol-pct, 0%) 100% no-repeat, var(--lt-line);
 }
 
 /* white info (i) icons */
 html[data-theme="light"] img[src$="info.png"] { filter: invert(0.62) hue-rotate(180deg); }
 
 /* Fajr / Isha angle badges: .text-light was white-on-pale-grey */
-html[data-theme="light"] .badge.bg-darkish { background-color: #d3d9df; color: #343a40 !important; }
+html[data-theme="light"] .badge.bg-darkish { background-color: var(--lt-hover); color: var(--lt-ink) !important; }
 
 /* off-state toggle switches */
-html[data-theme="light"] .px-switch { background: #b9c0c7; }
-html[data-theme="light"] .px-switch.on { background: #6a97c9; }
+html[data-theme="light"] .px-switch { background: var(--lt-line-strong); }
+html[data-theme="light"] .px-switch.on { background: var(--lt-accent); }
 
-html[data-theme="light"] .adlink { color: #5a626a; background-color: transparent; border-color: rgba(0, 0, 0, 0.12); }
-html[data-theme="light"] .adlink:hover { color: #212529; background-color: transparent; border-color: rgba(0, 0, 0, 0.22); }
+html[data-theme="light"] .adlink { color: var(--lt-muted); background-color: transparent; border-color: var(--lt-line); }
+html[data-theme="light"] .adlink:hover { color: var(--lt-ink); background-color: transparent; border-color: var(--lt-line-strong); }
 
-/* calendar: swap the yellow holiday accents for the theme blue */
-html[data-theme="light"] .cal-holyday-remaining { background-color: #6a97c9; color: #fff; }
+/* calendar: the holiday accents use the theme accent */
+html[data-theme="light"] .cal-holyday-remaining { background-color: var(--lt-accent); color: #fff; }
 html[data-theme="light"] .cal-holyday-remaining.remaining-today { background-color: #198754; color: #fff; }
-html[data-theme="light"] .cal-holyday-item.is-soon { background-color: rgba(106, 151, 201, 0.12); border-inline-start-color: #6a97c9; }
-html[data-theme="light"] .cal-day.holyday .cal-dot { background-color: #6a97c9; }
-html[data-theme="light"] .cal-day.holyday.other-month .cal-dot { background-color: #a9c4e2; }
+html[data-theme="light"] .cal-holyday-item.is-soon { background-color: rgba(43, 43, 43, 0.12); border-inline-start-color: var(--lt-accent); }
+html[data-theme="light"] .cal-day.holyday .cal-dot { background-color: var(--lt-accent); }
+html[data-theme="light"] .cal-day.holyday.other-month .cal-dot { background-color: var(--lt-accent-soft); }
 
-/* Hijri month name in the calendar title and the month-start day numbers: blue instead of gold */
+/* Hijri month name in the calendar title and the month-start day numbers: the theme accent */
 html[data-theme="light"] .cal-title .cal-title-hijri,
-html[data-theme="light"] .cal-day.cal-hijri-month-start .cal-hijri { color: #6a97c9; }
+html[data-theme="light"] .cal-day.cal-hijri-month-start .cal-hijri { color: var(--lt-accent); }
 
-/* alarms: blue accent instead of gold (nafl keeps its green) */
-html[data-theme="light"] .alarm-add-btn { --bs-btn-color: #fff; --bs-btn-bg: #6a97c9; --bs-btn-border-color: #6a97c9; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #5885b8; --bs-btn-hover-border-color: #5885b8; --bs-btn-active-color: #fff; --bs-btn-active-bg: #5885b8; --bs-btn-active-border-color: #5885b8; --bs-btn-focus-shadow-rgb: 106, 151, 201; }
-html[data-theme="light"] #addAlarmButton { color: #fff; background-color: #6a97c9; border-color: #6a97c9; --bs-btn-focus-shadow-rgb: 106, 151, 201; }
-html[data-theme="light"] #addAlarmButton:hover { background-color: #5885b8; border-color: #5885b8; }
-html[data-theme="light"] #alarms-tab #add-alarm-tab.active { color: #fff; background-color: #6a97c9; }
-html[data-theme="light"] .alarm-time { color: #2d6aa8; background-color: rgba(106, 151, 201, 0.12); border-color: rgba(106, 151, 201, 0.5); }
+/* alarms: the theme accent (nafl keeps its green) */
+html[data-theme="light"] .alarm-add-btn { --bs-btn-color: #fff; --bs-btn-bg: var(--lt-accent); --bs-btn-border-color: var(--lt-accent); --bs-btn-hover-color: #fff; --bs-btn-hover-bg: var(--lt-accent-hover); --bs-btn-hover-border-color: var(--lt-accent-hover); --bs-btn-active-color: #fff; --bs-btn-active-bg: var(--lt-accent-hover); --bs-btn-active-border-color: var(--lt-accent-hover); --bs-btn-focus-shadow-rgb: 43, 43, 43; }
+html[data-theme="light"] #addAlarmButton { color: #fff; background-color: var(--lt-accent); border-color: var(--lt-accent); --bs-btn-focus-shadow-rgb: 43, 43, 43; }
+html[data-theme="light"] #addAlarmButton:hover { background-color: var(--lt-accent-hover); border-color: var(--lt-accent-hover); }
+html[data-theme="light"] #alarms-tab #add-alarm-tab.active { color: #fff; background-color: var(--lt-accent); }
+html[data-theme="light"] .alarm-time { color: var(--lt-accent-ink); background-color: rgba(43, 43, 43, 0.12); border-color: rgba(43, 43, 43, 0.5); }
 html[data-theme="light"] .alarm-time.nafl-time { color: #2f6e4d; background-color: rgba(90, 158, 122, 0.16); border-color: rgba(90, 158, 122, 0.55); }
-html[data-theme="light"] .alarm-time.alarm-time-off { color: #5a626a; background-color: rgba(0, 0, 0, 0.04); border-color: rgba(0, 0, 0, 0.15); }
-html[data-theme="light"] .alarm-tip { background-color: rgba(106, 151, 201, 0.1); border-inline-start-color: #6a97c9; }
-html[data-theme="light"] .alarm-tip svg { stroke: #6a97c9; }
+html[data-theme="light"] .alarm-time.alarm-time-off { color: var(--lt-muted); background-color: rgba(0, 0, 0, 0.04); border-color: var(--lt-line); }
+html[data-theme="light"] .alarm-tip { background-color: rgba(43, 43, 43, 0.1); border-inline-start-color: var(--lt-accent); }
+html[data-theme="light"] .alarm-tip svg { stroke: var(--lt-accent); }
 
-html[data-theme="light"] .adlink-logo[src*="azanclock"] { filter: none; opacity: 0.75; }
-
-/* the last-hour highlight switch stays red (beats the blue on-switch rule above) */
+/* the last-hour highlight switch stays red (beats the accent on-switch rule above) */
 html[data-theme="light"] .lastHourHilite .px-switch.on { background: #F20031; }
 
-/* settings tab action buttons: soft tints instead of solid blue / red / grey */
-html[data-theme="light"] #settingsCodeButton { --bs-btn-color: #343a40; --bs-btn-bg: transparent; --bs-btn-border-color: #cfd5da; --bs-btn-hover-color: #343a40; --bs-btn-hover-bg: transparent; --bs-btn-hover-border-color: #c0c7ce; --bs-btn-active-color: #343a40; --bs-btn-active-bg: transparent; --bs-btn-active-border-color: #c0c7ce; --bs-btn-focus-shadow-rgb: 106, 151, 201; }
-html[data-theme="light"] #appResetButton { --bs-btn-color: #343a40; --bs-btn-bg: transparent; --bs-btn-border-color: #cfd5da; --bs-btn-hover-color: #343a40; --bs-btn-hover-bg: transparent; --bs-btn-hover-border-color: #c0c7ce; --bs-btn-active-color: #343a40; --bs-btn-active-bg: transparent; --bs-btn-active-border-color: #c0c7ce; --bs-btn-focus-shadow-rgb: 168, 50, 62; }
+/* settings tab action buttons: outlined instead of solid fills */
+html[data-theme="light"] #settingsCodeButton { --bs-btn-color: var(--lt-ink); --bs-btn-bg: transparent; --bs-btn-border-color: var(--lt-line); --bs-btn-hover-color: var(--lt-ink); --bs-btn-hover-bg: transparent; --bs-btn-hover-border-color: var(--lt-line-strong); --bs-btn-active-color: var(--lt-ink); --bs-btn-active-bg: transparent; --bs-btn-active-border-color: var(--lt-line-strong); --bs-btn-focus-shadow-rgb: 43, 43, 43; }
+html[data-theme="light"] #appResetButton { --bs-btn-color: var(--lt-ink); --bs-btn-bg: transparent; --bs-btn-border-color: var(--lt-line); --bs-btn-hover-color: var(--lt-ink); --bs-btn-hover-bg: transparent; --bs-btn-hover-border-color: var(--lt-line-strong); --bs-btn-active-color: var(--lt-ink); --bs-btn-active-bg: transparent; --bs-btn-active-border-color: var(--lt-line-strong); --bs-btn-focus-shadow-rgb: 168, 50, 62; }
 html[data-theme="light"] #appResetButton.text-light { color: var(--bs-btn-color) !important; }
-html[data-theme="light"] #themeToggle { --bs-btn-color: #343a40; --bs-btn-bg: transparent; --bs-btn-border-color: #cfd5da; --bs-btn-hover-color: #343a40; --bs-btn-hover-bg: transparent; --bs-btn-hover-border-color: #c0c7ce; --bs-btn-active-color: #343a40; --bs-btn-active-bg: transparent; --bs-btn-active-border-color: #c0c7ce; }
+html[data-theme="light"] #themeToggle { --bs-btn-color: var(--lt-ink); --bs-btn-bg: transparent; --bs-btn-border-color: var(--lt-line); --bs-btn-hover-color: var(--lt-ink); --bs-btn-hover-bg: transparent; --bs-btn-hover-border-color: var(--lt-line-strong); --bs-btn-active-color: var(--lt-ink); --bs-btn-active-bg: transparent; --bs-btn-active-border-color: var(--lt-line-strong); }
 
 /* lighter light mode: no heavy dark blocks. Highlights are white / pale with a border instead. */
 html[data-theme="light"] #vakitsRow1 .bg-dark, html[data-theme="light"] #vakitsRow2 .bg-dark {
-    background-color: #ffffff !important; border-color: #9fb0c3 !important; color: #212529;
+    background-color: var(--lt-inset) !important; border-color: var(--lt-line-strong) !important; color: var(--lt-ink);
 }
-html[data-theme="light"] #nextText[style*="whitesmoke"] { background-color: #ffffff !important; color: #343a40 !important; box-shadow: inset 0 0 0 1px #c9d2dc; }
-html[data-theme="light"] .btn-dark { --bs-btn-color: #343a40; --bs-btn-bg: #dde1e5; --bs-btn-border-color: #cdd3d9; --bs-btn-hover-color: #212529; --bs-btn-hover-bg: #cfd5db; --bs-btn-hover-border-color: #bcc3ca; --bs-btn-active-color: #212529; --bs-btn-active-bg: #cfd5db; --bs-btn-active-border-color: #bcc3ca; --bs-btn-disabled-color: #9aa1a8; --bs-btn-disabled-bg: #eceff2; --bs-btn-disabled-border-color: #e0e4e8; }
+html[data-theme="light"] #nextText[style*="whitesmoke"] { background-color: var(--lt-inset) !important; color: var(--lt-ink) !important; box-shadow: inset 0 0 0 1px var(--lt-line); }
+html[data-theme="light"] .btn-dark { --bs-btn-color: var(--lt-ink); --bs-btn-bg: var(--lt-hover); --bs-btn-border-color: var(--lt-line); --bs-btn-hover-color: var(--lt-ink); --bs-btn-hover-bg: var(--lt-line); --bs-btn-hover-border-color: var(--lt-line-strong); --bs-btn-active-color: var(--lt-ink); --bs-btn-active-bg: var(--lt-line); --bs-btn-active-border-color: var(--lt-line-strong); --bs-btn-disabled-color: var(--lt-faint); --bs-btn-disabled-bg: var(--lt-inset); --bs-btn-disabled-border-color: var(--lt-line); }
 html[data-theme="light"] #elapsedText.bg-darkish { background-color: transparent; }
 
 /* lighter settings: the grey panels / inactive buttons become white with a hairline border */
 html[data-theme="light"] .bg-darkish, html[data-theme="light"] .btn-darkish,
-html[data-theme="light"] .badge.bg-darkish, html[data-theme="light"] #alarms-tabContent { background-color: #ffffff; }
-html[data-theme="light"] .btn-darkish { border-color: #ffffff; }
-html[data-theme="light"] .btn-darkish:hover { background-color: #eef1f4; border-color: #c4ccd4; }
-html[data-theme="light"] .px-switch { background: #c3cad1; }
-html[data-theme="light"] .px-switch.on { background: #6a97c9; }
+html[data-theme="light"] .badge.bg-darkish, html[data-theme="light"] #alarms-tabContent { background-color: var(--lt-inset); }
+html[data-theme="light"] .btn-darkish { border-color: var(--lt-inset); }
+html[data-theme="light"] .btn-darkish:hover { background-color: var(--lt-hover); border-color: var(--lt-line-strong); }
+html[data-theme="light"] .px-switch { background: var(--lt-line-strong); }
+html[data-theme="light"] .px-switch.on { background: var(--lt-accent); }
 html[data-theme="light"] .lastHourHilite .px-switch.on { background: #F20031; }
 
 /* khatm bar: the surah currently loaded is saffron (the dark-mode gold gets lost on the light track) */
@@ -307,7 +324,22 @@ html[data-theme="light"] .fdate .badge { box-shadow: none; }
 /* audio-off icon: boost the red X that the invert filter dulls */
 html[data-theme="light"] .adhan-off { filter: invert(0.7) hue-rotate(180deg) saturate(3); }
 /* mic-na.svg is only ~30% opaque white: darken it and stack shadows to firm up the faint glyph */
-html[data-theme="light"] img[src$="mic-na.svg"] { filter: brightness(0) drop-shadow(0 0 0 #8d959d) drop-shadow(0 0 0 #8d959d) drop-shadow(0 0 0 #8d959d); }
+html[data-theme="light"] img[src$="mic-na.svg"] { filter: brightness(0) drop-shadow(0 0 0 #8f8f8f) drop-shadow(0 0 0 #8f8f8f) drop-shadow(0 0 0 #8f8f8f); }
 
 /* icon-style selector: the generated icons use light-on-dark text, so give the unselected button a dark chip */
-html[data-theme="light"] .iconButton.btn-darkish { --bs-btn-bg: #c4cad0; --bs-btn-border-color: #c4cad0; --bs-btn-hover-bg: #ccd2d7; --bs-btn-hover-border-color: #ccd2d7; --bs-btn-active-bg: #ccd2d7; --bs-btn-active-border-color: #ccd2d7; background-color: #c4cad0; border-color: #c4cad0; }
+html[data-theme="light"] .iconButton.btn-darkish { --bs-btn-bg: #c4c4c4; --bs-btn-border-color: #c4c4c4; --bs-btn-hover-bg: #cecece; --bs-btn-hover-border-color: #cecece; --bs-btn-active-bg: #cecece; --bs-btn-active-border-color: #cecece; background-color: #c4c4c4; border-color: #c4c4c4; }
+
+/* ---- Qur'an khatm completion overlay + dua: no gold in light mode. Plain panel, ink title, grey
+   flourish and dividers, an inset dua box, and the Restart pill in the theme accent. ---- */
+html[data-theme="light"] .quran-congrats-overlay { background: var(--surface); }
+html[data-theme="light"] .quran-congrats-text { background: none; -webkit-text-fill-color: currentColor; color: var(--lt-ink); }
+html[data-theme="light"] .quran-congrats-flourish::before { background: linear-gradient(to right, transparent, var(--lt-faint)); }
+html[data-theme="light"] .quran-congrats-flourish::after { background: linear-gradient(to left, transparent, var(--lt-faint)); }
+html[data-theme="light"] .quran-congrats-diamond { background: var(--lt-faint); }
+html[data-theme="light"] .quran-congrats-dua { background: var(--lt-inset); border-color: var(--lt-line); color: var(--lt-ink); }
+html[data-theme="light"] .quran-congrats-dua .quran-dua-divider { color: var(--lt-faint); }
+html[data-theme="light"] .quran-congrats-dua::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.06); }
+html[data-theme="light"] .quran-congrats-dua::-webkit-scrollbar-thumb { background: var(--lt-line-strong); }
+html[data-theme="light"] .quran-congrats-dua::-webkit-scrollbar-thumb:hover { background: var(--lt-faint); }
+html[data-theme="light"] .quran-congrats-reset { background: var(--lt-accent); color: #fff; box-shadow: none; }
+html[data-theme="light"] .quran-congrats-reset:hover { background: var(--lt-accent-hover); filter: none; }

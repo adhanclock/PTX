@@ -1710,8 +1710,8 @@ body {
     direction: ltr;                   /* puts the scrollbar on the right; the paragraphs below stay rtl */
 }
 
-/* slim gold scrollbar on a dark track — the overlay keeps its gold look in both themes, so the
-   `html` prefix out-ranks the light-theme .csb scrollbar colours */
+/* slim gold scrollbar on a dark track — the `html` prefix out-ranks the generic light-theme .csb
+   scrollbar colours; the overlay's own light colours are in light-theme.css */
 html .quran-congrats-dua::-webkit-scrollbar { width: 6px; }
 html .quran-congrats-dua::-webkit-scrollbar-track { background: rgba(212, 175, 55, 0.08); border-radius: 3px; }
 html .quran-congrats-dua::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, 0.6); border-radius: 3px; }
@@ -2411,12 +2411,6 @@ html[data-theme="light"] #themeToggle .theme-icon-sun {
 
 .adlink:hover .adlink-arrow {
     opacity: 1;
-}
-
-/* the azanclock logo is a black glyph on transparent: lighten it on the dark theme */
-.adlink-logo[src*="azanclock"] {
-    filter: invert(1);
-    opacity: 0.8;
 }
 
 /* address-row icon buttons: centre the glyph (an inline img otherwise rides the text baseline) */
