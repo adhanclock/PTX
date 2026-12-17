@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "தொழுகை நேரம், குர்ஆன் & ஸலவாத்",
+    "description": ""
+  },
+  "short_name": {
+    "message": "தொழுகை நேரங்கள்",
+    "description": ""
+  },
+  "description": {
+    "message": "தொழுகை நேரம், குர்ஆன், ஸலவாத் & ஹிஜ்ரி நாட்காட்டி.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "ta",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "JAKIM",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "இம்சக்",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "ஃபஜ்ர்",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "உதயம்",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "துஹா",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "துஹாவின் முடிவு",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "லுஹர்",
+    "description": ""
+  },
+  "asrText": {
+    "message": "அஸர் ",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "மஃரிப்",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "இஷா",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "நடுநிசி",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "ஜும்ஆ",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "மீதமுள்ள நேரம்",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "பாங்கு நேரம்",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "கணக்கீட்டு முறை",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "டெஸ்க்டாப் அறிவிப்புகள்",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "டெஸ்க்டாப் அறிவிப்புகள் இயக்கத்தில்",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "இம்சக்",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "நடுநிசி",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "ஐகான்கள் தெரிவிற்கு",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "இருப்பிடம் அல்லது அமைப்பு குறியீடு",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "ஆஃப்செட் அமைப்புகள் மற்றும் அசான்",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "குர்ஆன்",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "ஓதுபவர்",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "கேளுங்கள்",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "இடைநிறுத்து",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "அடுத்தது",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "முந்தையது",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "சூராவுக்குச் செல்",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "நிறைவு எனக் குறி",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "நிறைவு",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "சூரா",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "கத்தம் முன்னேற்றம்",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "உங்கள் கத்தமுக்கு வாழ்த்துகள்!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "மீண்டும் தொடங்கு",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "அடுத்த சூராவைத் தானாகத் தொடர்",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "ஸஜ்தா",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "இந்த சூராவில் ஸஜ்தா வசனம் உள்ளது (ஆயத்துஸ் ஸஜ்தா)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "பிடித்தவை",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "வரவிருக்கும் புனித நாட்கள்",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "இன்று",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "நாளை",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} நாட்களில்",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "வரவிருக்கும் புனித நாட்கள் இல்லை",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "இஸ்லாமிய புத்தாண்டு",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "ஆஷூரா நாள்",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "மௌலித் (நபி ﷺ பிறந்த நாள்)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "இஸ்ரா மற்றும் மிஃராஜ்",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "ரஜப் மாதத்தின் முதல் நாள்",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "லைலத்துர் ரகாயிப்",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "ஷஃபான் நடுஇரவு (பராஅத்)",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "ரமலான் மாதத்தின் முதல் நாள்",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "லைலத்துல் கத்ர்",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "ஈதுல் ஃபித்ர் (நோன்புப் பெருநாள்)",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "துல்ஹஜ் மாதத்தின் முதல் நாள்",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "தர்வியா நாள்",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "அரஃபா நாள்",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "ஈதுல் அள்ஹா (ஹஜ்ஜுப் பெருநாள்)",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "அசான் & குர்ஆன் ஒலி அளவு",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "ஹிஜ்ரி திகதி ஆஃப்செட் (நாட்கள்)",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "இஃப்தார் நேரம்",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "ஹனஃபி அஸர்",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "பகிர்வுக்கு நன்றி!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "மொழி",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24-h",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "கழிந்த நேரம்",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "அசானை இயக்கவும்",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "குறியீடு",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "உங்கள் அமைப்புக் குறியீடு உருவாக்கப்பட்ட நேரத்தில் உள்ள அனைத்து நீட்டிப்பு விருப்பங்களையும் கொண்டுள்ளது — இதில் இருப்பிடம், கணக்கீட்டு முறை, தனிப்பயன் நேர சரிசெய்தல் மற்றும் அざான் அமைப்புகள் அடங்கும். உங்கள் அமைப்புகளை புதிய சாதனத்தில் விரைவாக மீட்டமைக்க அல்லது பிறருடன் பகிர இந்தக் குறியீட்டை பயன்படுத்தலாம்.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "நகலெடுக்கப்பட்டது",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "வார நாட்கள்",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "தினமும்",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "முன்",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "பின்",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "இரவின் 1/3",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "இரவின் 2/3",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "நிமிடம்",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "அதான் அணைக்கப்பட்டிருந்தாலும் அலாரங்கள் எப்போதும் ஒலிக்கும்.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "எந்த அலாரமும் அமைக்கப்படவில்லை.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "அலாரம்",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "நஃபில் அலாரம்",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "அலாரங்கள்",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "சேர்",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "அமாவாசை",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "வளர்பிறை பிறை",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "முதல் கால்பகுதி",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "வளர்பிறை கூன் நிலா",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "பௌர்ணமி",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "தேய்பிறை கூன் நிலா",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "கடைசி கால்பகுதி",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "தேய்பிறை பிறை",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "ரமலான் தொடக்கம் மற்றும் பெருநாள் நாட்கள் போன்ற முக்கிய இஸ்லாமிய தேதிகளைத் தீர்மானிக்க, உங்கள் உள்ளூர் மத அதிகார அமைப்பைப் பின்பற்றவும். இங்கு காட்டப்படும் ஹிஜ்ரி தேதி உள்ளூர் பிறை பார்த்தல் அறிவிப்புகளிலிருந்து வேறுபடலாம்.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

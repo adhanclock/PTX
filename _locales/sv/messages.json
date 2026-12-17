@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "Bönetider, Koranen & Salawat",
+    "description": ""
+  },
+  "short_name": {
+    "message": "Bönetider",
+    "description": ""
+  },
+  "description": {
+    "message": "Bönetider, Koranen, Salawat & Hijri-kalender.",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "EUDiyanet",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "sv",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "Fajr",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "Sol",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "Duha",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "Slutet på Duha",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "Dhuhr",
+    "description": ""
+  },
+  "asrText": {
+    "message": "Asr",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "Maghrib",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "Isha",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "Midnatt",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "Jumuah",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "Återstående Tid",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "Tid För Adhan",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "Uträkningsmetod",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "Notifikationer För Skrivbord",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "Notifikationer för Skrivbord är påslagna",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "Midnatt",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "Välj Din Ikon-Stil",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "Plats eller inställningskod",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "Offsetinställningar och Adhaner",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "Koranen",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Recitatör",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Lyssna",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pausa",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Nästa",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Föregående",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Gå till sura…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Markera som klar",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Klar",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sura",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Khatm-framsteg",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Grattis till din khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Börja om",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Fortsätt automatiskt med nästa sura",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Denna sura innehåller en prostrationsvers (ayat as-sajda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favorit",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Kommande helgdagar",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Idag",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Imorgon",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "om {n} dagar",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Inga kommande helgdagar",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamiskt nyår",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Ashuradagen",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (profeten ﷺ:s födelsedag)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra och Miraj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Första dagen i Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Mitten av Shaban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Första dagen i Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Makternas natt)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Första dagen i Dhu al-Hijja",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Tarwiyahdagen",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Arafadagen",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha (Offerhögtiden)",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "Volym för Adhan och Koran",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "Utjämning För Hijri Datum (Dagar)",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "Iftar har trätt in",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "Hanafi Madhhab Sen Asr",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "Tack för din delning!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "Språk",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24-timformat",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "Förfluten tid",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "Aktivera Adhan",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "Inställningskod",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "Din inställningskod innehåller alla dina tilläggsinställningar vid tidpunkten för genereringen, inklusive plats, beräkningsmetod, anpassade tidsjusteringar och adhan-inställningar. Använd den för att snabbt återställa dina inställningar på en ny enhet eller dela dem med andra.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "Kopierat",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "Vardagar",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "Varje dag",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "före",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "efter",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "1/3 av natten",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "2/3 av natten",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "min",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "Alarm spelas alltid upp, även när adhan är avstängt.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "Inga alarm inställda.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "Alarm",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "Nafl-alarm",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "Alarm",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "Lägg till",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "Nymåne",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "Tilltagande skära",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "Första kvarteret",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "Tilltagande måne",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "Fullmåne",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "Avtagande måne",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "Sista kvarteret",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "Avtagande skära",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "Följ din lokala religiösa auktoritet när du fastställer viktiga islamiska datum, som början av ramadan och eid-dagarna. Det hijri-datum som visas här kan skilja sig från lokala besked om månskådning.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

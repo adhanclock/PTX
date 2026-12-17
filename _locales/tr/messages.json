@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "Namaz Vakitleri, Kur'an & Salavat",
+    "description": ""
+  },
+  "short_name": {
+    "message": "NamazVakitleri",
+    "description": ""
+  },
+  "description": {
+    "message": "Namaz vakitleri, Kur'an, Salavat ve Hicri takvim.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "tr",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "TurkiyeDiyanet",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "İmsak",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "Sabah",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "Güneş",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "Duha",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "Duha sonu",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "Öğle",
+    "description": ""
+  },
+  "asrText": {
+    "message": "İkindi",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "Akşam",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "Yatsı",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "Gece Yarısı",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "Cuma",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "Kalan Süre",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "Ezan Vakti",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "Hesaplama Metodu",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "Masaüstü bildirimlerini göster",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "Masaüstü bildirimleri açık.",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "Gece Yarısı",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "İkon Stiliniz",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "Konum veya Ayar Kodu",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "Temkin Ayarları ve Ezanlar",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "Kur'an",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Okuyan",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Dinle",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Duraklat",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Sonraki",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Önceki",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Sûreye git…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Tamamlandı işaretle",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Tamamlandı",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Sûre",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Hatim",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Hatminiz için tebrikler!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Yeniden başla",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Sonraki sûre ile devam et",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Secde",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Bu surede tilavet secdesi âyeti vardır",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favori",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Yaklaşan Mübarek Günler",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Bugün",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Yarın",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} gün sonra",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Yaklaşan mübarek gün yok",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Hicri Yılbaşı",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Aşure Günü",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mevlid Kandili ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "İsra ve Miraç",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Recep'in İlk Günü",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Regaib Kandili",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Berat Kandili",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Ramazan'ın İlk Günü",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Kadir Gecesi",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Ramazan Bayramı",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Zilhicce'nin İlk Günü",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Terviye Günü",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Arefe Günü",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Kurban Bayramı",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "Ezan ve Kur'an Ses Düzeyi",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "Hicri Gün Ayarı",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "İftara kalan",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "Hanefi Mezhebi Geç İkindi",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "Teşekkürler!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "Dil",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24-Saat",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "Geçen Süre",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "Ezan Oku",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "Ayar Kodu",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "Ayar Kodu, oluşturulduğu andaki tüm uzantı ayarlarınızı içerir; konum, hesaplama yöntemi, özel zaman düzeltmeleri ve ezanlar dahil. Bu kodu, ayarlarınızı yeni bir cihazda hızlıca geri yüklemek veya başkalarıyla paylaşmak için kullanabilirsiniz. Kopyalamak için tıklayın.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "Kopyalandı",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "Seçtiğiniz yöntem ({method}) için namaz vakti hesaplaması, daha yüksek doğruluk için güncellendi. Daha önce ayarladığınız manuel zaman düzeltmeleri (offset) 0'a sıfırlandı. Lütfen namaz vakitlerinizi kontrol edin ve yalnızca hâlâ gerekiyorsa düzeltmeleri yeniden uygulayın.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "Hafta içi",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "Her gün",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "önce",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "sonra",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "Gecenin 1/3'ü",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "Gecenin 2/3'ü",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "dk",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "Ezan çağrısı kapalı olsa bile alarmlar her zaman çalar.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "Alarm ayarlanmadı.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "Alarm",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "Nafile Alarm",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "Alarmlar",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "Ekle",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "Yeni Ay",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "Büyüyen Hilal",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "İlk Dördün",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "Şişkin Ay (büyüyen)",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "Dolunay",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "Şişkin Ay (küçülen)",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "Son Dördün",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "Küçülen Hilal",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "Ramazan'ın başlangıcı ve bayram günleri gibi önemli İslami tarihleri belirlerken lütfen yerel dini otoritenizi takip edin. Burada gösterilen Hicri tarih, yerel hilal gözlemi duyurularından farklı olabilir.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

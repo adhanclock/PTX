@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "礼拝時間・クルアーン・サラワート",
+    "description": ""
+  },
+  "short_name": {
+    "message": "お祈り時間",
+    "description": ""
+  },
+  "description": {
+    "message": "お祈りの時間、コーラン、サラワート、ヒジュラ暦。",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "ja",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "ISNA",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "イムサーク",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "ファジュル",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "日の出",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "ドゥハ",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "ドゥハの終わり",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "ズフル",
+    "description": ""
+  },
+  "asrText": {
+    "message": "アスル",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "マグリブ",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "イシャー",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "夜中",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "ジュムア",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "残り時間",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "アザーンの時間",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "計算方法",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "デスクトップ通知",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "デスクトップ通知は有効になっています。",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "イムサーク",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "夜中",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "アイコン様式を選択",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "位置情報または設定コード",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "オフセット設定とアザーン",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "クルアーン",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "朗誦者",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "再生",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "一時停止",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "次へ",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "前へ",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "スーラへ移動…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "完了としてマーク",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "完了",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "スーラ",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "ハトムの進捗",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "ハトム達成おめでとうございます!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "最初から",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "次のスーラを自動で続ける",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "サジダ",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "このスーラには跪拝の節(アーヤ・アッサジダ)があります",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "お気に入り",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "今後の聖日",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "今日",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "明日",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n}日後",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "今後の聖日はありません",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "イスラム暦の新年",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "アーシューラーの日",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "マウリド(預言者ﷺの生誕祭)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "イスラーとミウラージュ",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "ラジャブ月の初日",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "ライラトゥル・ラガーイブ",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "シャアバーン月の中日",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "ラマダーン月の初日",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "ライラトゥル・カドル(力の夜)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "イード・アル=フィトル",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "ズルヒッジャ月の初日",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "タルウィーヤの日",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "アラファの日",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "イード・アル=アドハー(犠牲祭)",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "アザーンとクルアーンの音量",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "ヒジリ日付のオフセット(日にち)",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "イフタール",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "ハナフィー宗門の遅いアスル",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "共有してくださり、ありがとうございます。",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "言語",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24時間",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "経過時間",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "アザーンを有効にする",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "設定コード",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "設定コードには、生成時点でのすべての拡張設定（位置情報、計算方法、カスタム時間オフセット、アザーン設定など）が含まれています。このコードを使えば、新しいデバイスで設定をすばやく復元したり、他の人と共有したりできます。",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "コピーしました",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "平日",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "毎日",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "前",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "後",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "夜の1/3",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "夜の2/3",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "分",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "アザーンがオフでも、アラームは常に再生されます。",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "アラームが設定されていません。",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "アラーム",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "ナフルアラーム",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "アラーム",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "追加",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "新月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "三日月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "上弦の月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "満ちていく月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "満月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "欠けていく月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "下弦の月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "有明月",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "ラマダンの開始やイードの日など、重要なイスラムの日付については、お住まいの地域の宗教当局に従ってください。ここに表示されるヒジュラ暦の日付は、地域の新月観測の発表と異なる場合があります。",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

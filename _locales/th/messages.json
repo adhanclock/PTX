@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "เวลาละหมาด อัลกุรอาน และซอละวาต",
+    "description": ""
+  },
+  "short_name": {
+    "message": "เวลาละหมาด",
+    "description": ""
+  },
+  "description": {
+    "message": "เวลาละหมาด อัลกุรอาน ซอลาวาต และปฏิทินฮิจเราะห์",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "th",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "JAKIM",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "อมิซกั",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "ฟาญะร",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "ซบุ ฮ",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "ดูฮา",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "สิ้นสุดดุฮา",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "ซฮุ รยี",
+    "description": ""
+  },
+  "asrText": {
+    "message": "อสั ร",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "มฆั รบิ",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "อซี า",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "กลางคนื",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "ญมุ อะห",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "เวลาทเี่ หลอื อย",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "เวลาอาซาน",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "วธิคีำ นวณเวลา",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "การแจง้เตอื นเดสกท์ อป",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "การแจง้เตอื นของเดสกท์ อปเปิดไดแ้ลว้",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "อมิซกั ",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "กลางคนื",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "เลอื กสไตลไ์ อคอนของคณุ ",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "ตำแหน่งหรือรหัสการตั้งค่า",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "การตั้งค่าออฟเซ็ตและอะซาน",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "อัลกุรอาน",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "ผู้อ่าน",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "ฟัง",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "หยุดชั่วคราว",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "ถัดไป",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "ก่อนหน้า",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "ไปที่ซูเราะฮ์…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "ทำเครื่องหมายว่าอ่านจบ",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "อ่านจบแล้ว",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "ซูเราะฮ์",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "ความคืบหน้าการอ่านจบ (คอตัม)",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "ขอแสดงความยินดีที่อ่านอัลกุรอานจบ!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "เริ่มใหม่",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "เล่นซูเราะฮ์ถัดไปโดยอัตโนมัติ",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "สุญูด",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "ซูเราะฮ์นี้มีอายะฮ์สุญูด (อายะฮ์อัสสัจญ์ดะฮ์)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "รายการโปรด",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "วันสำคัญที่กำลังจะมาถึง",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "วันนี้",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "พรุ่งนี้",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "ในอีก {n} วัน",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "ไม่มีวันสำคัญที่กำลังจะมาถึง",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "ปีใหม่อิสลาม",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "วันอาชูรออ์",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "เมาลิด (วันประสูติของท่านศาสดา ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "อิสรออ์และมิอฺรอจญ์",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "วันแรกของเดือนรอญับ",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "ลัยละตุลเราะฆออิบ",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "กลางเดือนชะอฺบาน",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "วันแรกของเดือนรอมฎอน",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "ลัยละตุลก็อดร์ (คืนก็อดร์)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "อีดิลฟิตร์",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "วันแรกของเดือนซุลฮิจญะฮ์",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "วันตัรวียะฮ์",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "วันอะเราะฟะฮ์",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "อีดิลอัฎฮา",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "ระดับเสียงอะซานและอัลกุรอาน",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "ตงั้คา่ เวลาฮจิเราะหศ์ กั ราช(วนั )",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "ละศลี อดในเวลา",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "เวลาละหมาดอสั รขี องฮานาฟี",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "ของคณุ สำ หรับการแบง่ ปัน",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "ภาษา",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24-h",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "เวลาที่ผ่านไป",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "เปิดใช้งานอะซาน",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "รหัสการตั้งค่า",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "รหัสการตั้งค่าของคุณจะรวมการตั้งค่าทั้งหมดของส่วนขยาย ณ เวลาที่สร้างขึ้น รวมถึงตำแหน่ง วิธีการคำนวณ การปรับเวลาแบบกำหนดเอง และการตั้งค่าอาซาน ใช้รหัสดังกล่าวเพื่อกู้คืนการตั้งค่าของคุณอย่างรวดเร็วบนอุปกรณ์ใหม่ หรือแบ่งปันกับผู้อื่น",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "คัดลอกแล้ว",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "วันธรรมดา",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "ทุกวัน",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "ก่อน",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "หลัง",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "1/3 ของคืน",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "2/3 ของคืน",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "นาที",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "การแจ้งเตือนจะเล่นเสมอ แม้ปิดเสียงอะซานไว้",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "ยังไม่มีการตั้งการเตือน",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "ปลุก",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "ปลุกนัฟล์",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "การปลุก",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "เพิ่ม",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "จันทร์ดับ",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "จันทร์เสี้ยวข้างขึ้น",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "ข้างขึ้นครึ่งดวง",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "ข้างขึ้นค่อนดวง",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "จันทร์เต็มดวง",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "ข้างแรมค่อนดวง",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "ข้างแรมครึ่งดวง",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "จันทร์เสี้ยวข้างแรม",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "โปรดปฏิบัติตามหน่วยงานศาสนาในท้องถิ่นของคุณในการกำหนดวันสำคัญทางศาสนาอิสลาม เช่น วันเริ่มต้นเดือนรอมฎอนและวันอีด วันที่ฮิจเราะห์ที่แสดงที่นี่อาจแตกต่างจากประกาศการดูดวงจันทร์ในท้องถิ่น",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

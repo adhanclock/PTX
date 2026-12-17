@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "기도 시간, 꾸란 & 살라왓",
+    "description": ""
+  },
+  "short_name": {
+    "message": "기도시간",
+    "description": ""
+  },
+  "description": {
+    "message": "기도 시간, 꾸란, 살라와트 및 히즈리 달력.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "ko",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "MWL",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "임사크",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "파즈르",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "일출",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "두하",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "두하의 끝",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "두흐르",
+    "description": ""
+  },
+  "asrText": {
+    "message": "아스르",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "마그립",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "이샤",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "한밤중",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "금요일기도",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "남은 시간",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "아잔 시간",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "계산 방법",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "데이스크톱 알림",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "데이스크톱 알림은 켜져 있습니다.",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "임사크",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "한밤중",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "아이콘 스타일을 선택하세요",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "위치 또는 설정 코드",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "오프셋 설정 및 아잔",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "꾸란",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "낭송자",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "듣기",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "일시정지",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "다음",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "이전",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "수라로 이동…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "완료로 표시",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "완료됨",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "수라",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "하트마 진행률",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "하트마 완료를 축하드립니다!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "다시 시작",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "다음 수라 자동 재생",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "사즈다",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "이 수라에는 엎드려 절하는 구절(아야트 아스사즈다)이 있습니다",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "즐겨찾기",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "다가오는 성일",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "오늘",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "내일",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n}일 후",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "다가오는 성일이 없습니다",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "이슬람 새해",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "아슈라의 날",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "마울리드 (예언자 ﷺ 탄생일)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "이스라와 미으라즈",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "라잡월 첫째 날",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "라일라툴 라가이브",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "샤반월 중순",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "라마단월 첫째 날",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "라일라툴 까드르 (권능의 밤)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "이드 알피트르",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "둘히자월 첫째 날",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "타르위야의 날",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "아라파의 날",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "이드 알아드하 (희생제)",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "아잔 및 꾸란 음량",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "이슬람력 오프셋 (요일)",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "이프타르는",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "하나피파 마드합 늦은 아스르",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "공유 감사합니다!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "언어",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24 시간",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "경과 시간",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "아잔 활성화",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "설정 코드",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "설정 코드는 생성 시점의 모든 확장 설정을 포함하며, 위치, 계산 방법, 사용자 지정 시간 오프셋, 아잔 설정 등이 포함됩니다. 이 코드를 사용하여 새 기기에서 설정을 빠르게 복원하거나 다른 사람과 공유할 수 있습니다.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "복사됨",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "평일",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "매일",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "전",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "후",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "밤 1/3",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "밤 2/3",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "분",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "아잔이 꺼져 있어도 알람은 항상 재생됩니다.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "설정된 알람이 없습니다.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "알람",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "나플 알람",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "알람",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "추가",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "삭",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "초승달",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "상현달",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "차오르는 달",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "보름달",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "기우는 달",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "하현달",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "그믐달",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "라마단의 시작과 이드 날짜 등 중요한 이슬람 날짜를 정할 때는 해당 지역 종교 당국의 안내를 따르십시오. 여기에 표시된 히즈라력 날짜는 지역의 초승달 관측 발표와 다를 수 있습니다.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

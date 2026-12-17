@@ -1,0 +1,612 @@
+﻿<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/smart-azan-clock.css">
+    <link rel="stylesheet" href="css/light-theme.css">
+    <script src="js/theme.js"></script>
+    <script src="js/adlinks.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/vars.js"></script>
+</head>
+
+<body>
+    <div id="appDiv">
+        <div id="topCard" class="card bg-dark text-light mt-0 pt-0 text-center border-0">
+            <div id="loading" style="display:none;">
+                <div id="loadingInnerDiv">
+                    <img id="loadingImg" src="images/check.png" />
+                </div>
+            </div>
+            <div id="audioPlayerDiv" style="display:none;">
+                <div class="d-flex flex-column justify-content-center align-items-center gap-3 h-100">
+                    <div><audio id="audioPlayer"></audio></div>
+                </div>
+            </div>
+
+            <div class="card-header p-1 m-0">
+
+                <div class="d-flex flex-row justify-content-between align-items-center">
+
+                    <div class="menu-row">
+                        <div id="menu-div-clock" class="menu-div bg-secondary pointerOn rounded">
+                            <img class="menu-img menu-clock-img" />
+                        </div>
+                        <div id="menu-div-settings" class="menu-div menu-settings pointerOn rounded">
+                            <img class="menu-img pointerOn" src="images/settings.svg" />
+                        </div>
+                        <div id="menu-div-adhans-offsets" class="menu-div menu-adhans-offsets rounded pointerOn">
+                            <img id="offset-adjustments-blank" style="display:none;" class="menu-img offset-adjustments"
+                                src="images/offset-adjustments-blank.svg" />
+                            <img id="offset-adjustments-red" style="display:none;" class="menu-img offset-adjustments"
+                                src="images/offset-adjustments-red.svg" />
+                        </div>
+                        <div id="menu-div-alarms" class="menu-div menu-alarms rounded pointerOn">
+                            <img id="alarmMenuIcon" class="menu-img" src="images/alarm.svg" />
+                        </div>
+                        <div id="menu-div-calendar" class="menu-div menu-calendar pointerOn rounded">
+                            <img class="menu-img" src="images/calendar.svg" />
+                        </div>
+                        <div id="menu-div-salawat" class="menu-div menu-salawat pointerOn rounded" title="Salawat">
+                            <img class="menu-img salawat-menu-icon" src="images/salawat.svg" />
+                            <svg id="salawatDailyMoon" class="salawat-daily-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="salawatMoonFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fef7dc"/><stop offset="0.55" stop-color="#faebb5"/><stop offset="1" stop-color="#e3cc85"/></linearGradient></defs><path d="M15.5 2.5A10 10 0 1 0 21.5 17 8 8 0 1 1 15.5 2.5Z" transform="rotate(-15 12 12)" fill="url(#salawatMoonFill)"/></svg><span id="salawatDailyLine" class="salawat-daily-line" style="display:none;"></span>
+                        </div>
+                        <div id="menu-div-quran" class="menu-div menu-quran pointerOn rounded">
+                            <img class="menu-img quran-menu-icon" src="images/quran.svg" />
+                        </div>
+                    </div>
+
+                    <div class="menu-end">
+                        <div id="addressMenuText" class="menu-text badge bg-light text-dark menu-settings pointerOn">
+                        </div>
+                        <button id="quranHeaderToggle" type="button" class="quran-header-toggle"
+                            aria-label="Play or pause Qur'an" title="Qur'an"><svg class="qicon qplay"
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path
+                                    d="M8 5v14l11-7z" /></svg><svg class="qicon qpause" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 24 24" fill="currentColor"><path
+                                    d="M6 5h4v14H6zM14 5h4v14h-4z" /></svg></button>
+                        <div id="stopAdhanDiv" class="pointerOn" style="display:none;">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path
+                                    d="M6 5h4v14H6zM14 5h4v14h-4z" /></svg>
+                        </div>
+                        <span class="adhansToggle pointerOn d-flex align-items-center"
+                            title="Azan audio on / off — tap to change" style="line-height:1;">
+                            <img class="adhan-on" src="images/audio-on.png" style="height:18px; display:none;" />
+                            <img class="adhan-off" src="images/audio-off.png" style="height:18px; display:none;" />
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="card-body py-0 px-3">
+
+                <div id="times" class="tabDiv text-center">
+
+                    <div class="clock-wrap mt-2"><img class="align-center img-fluid" id="clock" /></div>
+
+                    <div class="d-flex flex-row justify-content-center align-items-center mt-1">
+                        <div>
+                            <div>
+                                <span id="ntTitle" class="small"></span>
+                            </div>
+                            <div id="nextText" class="badge"></div>
+                            <div class="mt-1">
+                                <span id="elapsedText" class="badge bg-darkish"></span>
+                                <span id="remainingForIftar" class="badge bg-success text-light"></span>
+                            </div>
+                            <div class="mt-2">
+                                <a id="adlink" class="adlink" target="_blank" rel="noopener" style="display:none;"><img id="adlinkLogo" class="adlink-logo" alt="" /><span id="adlinkText"></span><svg class="adlink-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div id="calendarTab" class="tabDiv text-center h-100" style="display:none;">
+
+                    <div class="d-flex flex-column h-100" style="overflow:hidden;">
+
+                        <div class="cal-nav d-flex flex-row align-items-center justify-content-between gap-1 flex-shrink-0">
+                            <button id="calPrev" type="button" class="btn btn-darkish btn-sm cal-nav-btn"
+                                aria-label="Previous month">‹</button>
+                            <div id="calTitle" class="cal-title pointerOn flex-fill"></div>
+                            <button id="calNext" type="button" class="btn btn-darkish btn-sm cal-nav-btn"
+                                aria-label="Next month">›</button>
+                        </div>
+
+                        <div id="calWeekdays" class="cal-grid cal-weekdays flex-shrink-0"></div>
+
+                        <div id="calDays" class="cal-grid cal-days flex-shrink-0"></div>
+
+                        <div id="calUpcomingTitle" class="cal-upcoming-title flex-shrink-0"></div>
+
+                        <div id="calUpcoming" class="cal-upcoming flex-grow-1 csb pe-1"></div>
+
+                    </div>
+
+                </div>
+
+                <div id="basicSettings" class="tabDiv text-start" style="display:none">
+
+                    <form id="addressForm">
+                        <div class="badge mt-1 p-0" id="addressTitle"></div>
+                        <div class="d-flex flex-row justify-content-between gap-1">
+                            <div class="flex-fill"><input type="text" class="form-control form-control-sm"
+                                    name="address" id="address" />
+                            </div>
+                            <div><button type="submit" id="addressButton" class="btn btn-primary btn-sm"><img
+                                        src="images/right-arrow.svg" /></button></div>
+                            <div><button title="Google Maps" type="button" id="googleMapsButton"
+                                    class="btn btn-secondary btn-sm"><img src="images/google-maps.svg" /></button></div>
+                        </div>
+                    </form>
+
+                    <div class="mt-1">
+                        <div class="badge p-0" id="calculationMethodTitle"></div>
+                        <select class="form-control form-control-sm" id="calculationMethod">
+                        </select>
+                    </div>
+
+                    <div class="mt-1">
+                        <span class="badge bg-darkish text-light" id="fajrAngle"></span>
+                        <span class="badge bg-darkish text-light" id="ishaAngle"></span>
+                    </div>
+
+                    <div class="mt-1">
+                        <div class="d-flex flex-row justify-content-between align-items-center">
+                            <div class="badge px-0" id="iconTitle"></div>
+
+                            <div id="lastHourHiliteOn" class="lastHourHilite badge pointerOn p-0" style="display:none;">
+                                <span class="px-switch on" title="Last hour highlight: ON"></span>
+                            </div>
+                            <div id="lastHourHiliteOff" class="lastHourHilite badge pointerOn p-0"
+                                style="display:none;">
+                                <span class="px-switch" title="Last hour highlight: OFF"></span>
+                            </div>
+                        </div>
+                        <div class="btn-group btn-group-sm col-12" role="group">
+                            <button id="badgeButton" type="button" value="badge" class="btn iconButton">
+                                <img id="barImg" class="mt-1" />
+                            </button>
+                            <button id="clockButton" type="button" value="clock" class="btn iconButton">
+                                <img id="iconImg" />
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-row justify-content-between gap-1 mt-2">
+                        <div class="adhansToggle bg-darkish rounded px-2 py-1 pointerOn flex-fill">
+                            <span class="px-switch" id="adhanEnabledSwitch"></span>
+                            <span class="badge px-1" id="enableAdhanCallsTitle"></span>
+                            <img class="adhan-on" src="images/audio-on.png" style="height:19px; display: none;" />
+                            <img class="adhan-off" src="images/audio-off.png" style="height:19px; display:none;" />
+                        </div>
+                        <div class="bg-darkish rounded menu-adhans-offsets px-2 py-1 pointerOn">
+                            <img class="adhan-on" src="images/mic.svg" style="height:19px; display: none;" />
+                            <img class="adhan-off" src="images/mic-na.svg" style="height:19px; display:none;" />
+                        </div>
+                    </div>
+
+                    <div id="desktopNotificationsToggle" class="bg-darkish rounded px-2 py-1 mt-1 pointerOn flex-fill">
+                        <span class="px-switch" id="desktopNotificationsSwitch"></span>
+                        <span class="badge px-1" id="desktopNotificationsTitle"></span>
+                    </div>
+
+                    <div id="hanafiAsrToggle" class="bg-darkish rounded px-2 py-1 mt-1 pointerOn">
+                        <span class="px-switch" id="hanafiAsrSwitch"></span>
+                        <span class="badge px-1" id="hanafiAsrTitle"></span>
+                    </div>
+
+                    <div class="d-flex flex-row justify-content-between gap-1 mt-1">
+                        <div id="showImsakToggle" class="bg-darkish rounded px-2 py-1 pointerOn flex-fill">
+                            <span class="px-switch" id="showImsakSwitch"></span>
+                            <span class="badge px-1" id="showImsakTitle"></span>
+                        </div>
+                        <div id="showDuhaToggle" class="bg-darkish rounded px-2 py-1 pointerOn flex-fill">
+                            <span class="px-switch" id="showDuhaSwitch"></span>
+                            <span class="badge px-1 duhaText"></span>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex flex-row justify-content-between gap-1 mt-1">
+                        <div id="showMidnightToggle" class="bg-darkish rounded px-2 py-1 pointerOn flex-fill">
+                            <span class="px-switch" id="showMidnightSwitch"></span>
+                            <span class="badge px-1" id="showMidnightTitle"></span>
+                        </div>
+                        <div id="hour24Toggle" class="bg-darkish rounded px-2 py-1 pointerOn flex-fill">
+                            <span class="px-switch" id="hour24Switch"></span>
+                            <span class="badge px-1" id="hour24Title"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="adhanOffsetSettings" class="tabDiv text-start h-100 pb-2" style="display:none;">
+
+                    <div class="d-flex flex-column h-100 justify-content-between" style="overflow: hidden;">
+
+                        <div id="adhanOffsetSettingsContent"></div>
+
+                        <div>
+                            <div class="badge p-0" id="audioVolumeTitle"></div>
+                            <div id="audioVolumeDiv" class="bg-darkish rounded px-2 py-1">
+                                <div class="d-flex flex-row align-items-center justify-content-start gap-2">
+                                    <div class="flex-shrink-1 d-flex align-items-center">
+                                        <img id="audioVolumeIcon" class="d-block" src="images/audio-on.png" style="width: 22px;" />
+                                    </div>
+                                    <div class="flex-grow-1 d-flex align-items-center">
+                                        <input type="range" class="form-range volume-range m-0" min="1" max="10" increment="1"
+                                            id="volume">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="d-flex align-items-center gap-1">
+                                <div class="badge p-0" id="hijriDateOffsetTitle"></div>
+                                <span id="hijriOffsetInfoIcon" class="info-icon" role="img" aria-label="Info" tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="4.8" r="0.95" fill="currentColor"/><rect x="7.25" y="6.8" width="1.5" height="5" rx="0.75" fill="currentColor"/></svg></span>
+                            </div>
+                            <div class="bg-darkish px-1 py-1 rounded">
+                                <div class="d-flex flex-row align-items-end justify-content-between">
+                                    <div class="col-7">
+                                        <span class="todaysDateArabic badge"></span>
+                                    </div>
+                                    <div class="col-5">
+                                        <div class="d-flex flex-row gap-1 justify-content-center">
+                                            <div><button id="hijriDateDecrease"
+                                                    class="btn btn-dark btn-xs pointerOn">-</button>
+                                            </div>
+                                            <div><span id="hijriDateOffset" class="badge bg-light text-dark">0</span>
+                                            </div>
+                                            <div><button id="hijriDateIncrease"
+                                                    class="btn btn-dark btn-xs pointerOn">+</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-row justify-content-between align-items-center gap-1">
+                            <div>
+                                <select class="form-control form-control-sm" id="displayLanguage">
+                                </select>
+                            </div>
+
+                            <div class="flex-fill">
+                                <button id="settingsCodeButton" title="SettingsCode"
+                                    class="btn btn-sm btn-primary p-1 col-12">
+                                    <span class="d-inline-flex"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg></span>
+                                    <span id="settingsCodeTitle"></span>
+                                </button>
+                            </div>
+
+                            <div class="col-2">
+                                <button id="appResetButton" title="Reset"
+                                    class="btn btn-danger col-12 p-1 text-light btn-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><polyline points="3 3 3 9 9 9"/></svg>
+                                </button>
+                            </div>
+
+                            <div class="col-2">
+                                <button id="themeToggle" type="button" title="Switch to light mode"
+                                    class="btn btn-secondary col-12 p-1 btn-sm">
+                                    <svg class="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                                    <svg class="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div id="alarmsSettings" class="tabDiv text-start h-100 pt-2 pb-2" style="display:none;">
+
+                    <!-- List view: alarm count header + Add button, shown first -->
+                    <div id="alarmListView" class="d-flex flex-column h-100" style="overflow:hidden;">
+
+                        <div class="flex-shrink-0 d-flex align-items-center justify-content-between mb-2">
+                            <div class="alarms-header-title"><span class="alarmsHeaderText">Alarms</span> <span id="alarmsCount">(0)</span></div>
+                            <button id="showAlarmFormBtn" type="button" class="btn btn-xs alarm-add-btn"><span class="alarm-add-plus">+</span><span class="addAlarmText visually-hidden">Add</span></button>
+                        </div>
+
+                        <div id="alarmsList" class="flex-grow-1 csb pe-1" style="overflow-y:auto; min-height:0;"></div>
+
+                    </div>
+
+                    <!-- Form view: hidden until the user taps Add -->
+                    <div id="alarmFormView" class="alarm-hidden">
+
+                        <div class="alarm-form-head">
+                            <button id="alarmFormBackBtn" type="button" class="alarm-back-btn" aria-label="Back"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+
+                            <ul class="nav nav-pills nav-justified" id="alarms-tab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active btn-sm py-1" id="add-alarm-tab"
+                                        data-bs-toggle="pill" data-bs-target="#add-alarm-pane" type="button" role="tab"><span class="alarmTabText">Alarm</span></button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link btn-sm py-1" id="add-nafl-tab"
+                                        data-bs-toggle="pill" data-bs-target="#add-nafl-pane" type="button" role="tab"><span class="naflTabText">Nafl Alarm</span></button>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="tab-content py-2 px-2" id="alarms-tabContent">
+
+                            <div class="tab-pane fade show active" id="add-alarm-pane" role="tabpanel">
+                                <select id="alarmSound" class="form-control form-control-sm mb-2"></select>
+                                <select id="alarmFrequency" class="form-control form-control-sm mb-2">
+                                    <option value="W" class="weekdaysText">Weekdays</option>
+                                    <option value="E" class="everydayText">Everyday</option>
+                                </select>
+                                <div class="d-flex flex-row align-items-center gap-1">
+                                    <span class="small" style="padding-inline-end:5px;">at</span>
+                                    <select id="alarmHour" class="form-control form-control-sm p-1"></select>
+                                    <span class="small">:</span>
+                                    <select id="alarmMinute" class="form-control form-control-sm p-1"></select>
+                                    <select id="alarmAp" class="form-control form-control-sm p-1">
+                                        <option value="am">am</option>
+                                        <option value="pm">pm</option>
+                                    </select>
+                                    <button id="addAlarmButton" type="button"
+                                        class="btn btn-sm btn-warning px-3 ms-auto">+</button>
+                                </div>
+                            </div>
+
+                            <div class="tab-pane fade" id="add-nafl-pane" role="tabpanel">
+                                <select id="naflSound" class="form-control form-control-sm mb-2"></select>
+                                <select id="naflVakit" class="form-control form-control-sm mb-2"></select>
+                                <div class="d-flex flex-row align-items-center gap-1">
+                                    <select id="naflMinutes" class="form-control form-control-sm p-1"></select>
+                                    <select id="naflWhen" class="form-control form-control-sm p-1">
+                                        <option value="before" class="beforeText">before</option>
+                                        <option value="after" class="afterText">after</option>
+                                    </select>
+                                    <button id="addNaflButton" type="button"
+                                        class="btn btn-sm btn-success px-3 ms-auto">+</button>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div id="salawatTab" class="tabDiv h-100" style="display:none;">
+                    <div class="salawat-wrap d-flex flex-column h-100">
+                        <div class="salawat-card">
+                            <div class="salawat-asma-row">
+                                <button id="salawatPrevBtn" type="button" class="quran-disp-nav quran-disp-prev salawat-arrow" aria-label="Previous" title="Previous"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="salawatArrowGoldL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeeb8"/><stop offset="0.55" stop-color="#e7cf86"/><stop offset="1" stop-color="#d4af37"/></linearGradient></defs><path d="M16 3 6.9 11.3Q6.2 12 6.9 12.7L16 21 11.6 12Z" fill="url(#salawatArrowGoldL)"/></svg></button>
+                                <div id="salawatAsma" class="salawat-asma" style="display:none;"></div>
+                                <button id="salawatNextBtn" type="button" class="quran-disp-nav quran-disp-next salawat-arrow" aria-label="Next" title="Next"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="salawatArrowGoldR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeeb8"/><stop offset="0.55" stop-color="#e7cf86"/><stop offset="1" stop-color="#d4af37"/></linearGradient></defs><path d="M8 3 17.1 11.3Q17.8 12 17.1 12.7L8 21 12.4 12Z" fill="url(#salawatArrowGoldR)"/></svg></button>
+                            </div>
+                            <div id="salawatScroll" class="salawat-scroll csb">
+                                <div id="salawatArabic" class="salawat-arabic" dir="rtl" lang="ar"></div>
+                                <div id="salawatCheckRow" class="quran-check-row" style="display:none;">
+                                    <span class="quran-check-center">
+                                        <span id="salawatCheck" class="quran-name-check" role="button" aria-label="Mark as read" title="Mark as read"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span>
+                                    </span>
+                                </div>
+                                <div id="salawatMore" class="salawat-more" style="display:none;">
+                                    <div id="salawatTranslit" class="salawat-translit" dir="ltr"></div>
+                                    <div id="salawatEn" class="salawat-en" dir="ltr"></div>
+                                </div>
+                                <div id="salawatStatus" class="salawat-status"></div>
+                            <div class="salawat-foot d-flex flex-row align-items-center justify-content-between">
+                                <div class="salawat-nav d-flex flex-row">
+                                    <button id="salawatTranslitToggle" type="button" class="salawat-nav-btn salawat-toggle on" aria-pressed="true" aria-label="Transliteration" title="Transliteration">Aa</button>
+                                    <button id="salawatEnToggle" type="button" class="salawat-nav-btn salawat-toggle on" aria-pressed="true" aria-label="English translation" title="English translation">EN</button>
+                                </div>
+                                <div class="salawat-nav d-flex flex-row">
+                                    <button id="salawatShare" type="button" class="salawat-nav-btn" aria-label="Share" title="Share"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg></button>
+                                    <a id="salawatSource" class="salawat-nav-btn" target="_blank" rel="noopener" href="#" style="display:none;" aria-label="Source" title="Source"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></a>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="quranTab" class="tabDiv h-100" style="display:none;">
+                    <div class="quran-player d-flex flex-column h-100">
+                        <div class="quran-controls d-flex flex-column flex-grow-1 justify-content-center">
+
+                            <div class="quran-display">
+                                <button id="quranDispPrevBtn" type="button" class="quran-disp-nav quran-disp-prev" aria-label="Previous surah" title="Previous surah"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="quranArrowGoldL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeeb8"/><stop offset="0.55" stop-color="#e7cf86"/><stop offset="1" stop-color="#d4af37"/></linearGradient></defs><path d="M16 3 6.9 11.3Q6.2 12 6.9 12.7L16 21 11.6 12Z" fill="url(#quranArrowGoldL)"/></svg></button>
+                                <button id="quranDispNextBtn" type="button" class="quran-disp-nav quran-disp-next" aria-label="Next surah" title="Next surah"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="quranArrowGoldR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeeb8"/><stop offset="0.55" stop-color="#e7cf86"/><stop offset="1" stop-color="#d4af37"/></linearGradient></defs><path d="M8 3 17.1 11.3Q17.8 12 17.1 12.7L8 21 12.4 12Z" fill="url(#quranArrowGoldR)"/></svg></button>
+                                <div id="quranSurahCaption" class="quran-surah-caption">
+                                    <span id="quranSurahNumber" class="quran-surah-number"></span>
+                                </div>
+                                <div id="quranSurahArabic" class="quran-surah-arabic"></div>
+                                <div class="quran-surah-name-row">
+                                    <button id="quranSurahBtn" type="button" class="quran-name-link"
+                                        aria-label="Change surah">
+                                        <span id="quranSurahName" class="quran-surah-name"></span>
+                                    </button>
+                                    <span id="quranSajdaBadge" class="quran-sajda-badge" style="display:none;"
+                                        aria-hidden="true"><span class="quran-sajda-mark">۩</span></span>
+                                </div>
+                                <div class="quran-check-row">
+                                    <span class="quran-check-center">
+                                        <span id="quranSurahCheck" class="quran-name-check" role="button"
+                                            aria-label="Toggle completed"><svg xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                                stroke-linecap="round" stroke-linejoin="round"><path
+                                                    d="M20 6 9 17l-5-5" /></svg></span>
+                                    </span>
+                                </div>
+                                <div class="quran-links-row d-flex flex-row align-items-center justify-content-center">
+                                    <button id="quranReciterBtn" type="button" class="quran-reciter-btn" aria-label="Reciter"
+                                        title="Reciter">
+                                        <svg class="quran-mic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3" /><path
+                                                d="M5 10a7 7 0 0 0 14 0" /><line x1="12" y1="19" x2="12" y2="22" /></svg>
+                                        <span id="quranReciterName" class="quran-reciter-name">—</span>
+                                    </button>
+                                    <a id="quranComLink" class="quran-reciter-btn quran-com-link" target="_blank"
+                                        rel="noopener" aria-label="Open this surah on quran.com" title="Open on quran.com"
+                                        href="https://quran.com/1">
+                                        <svg class="quran-mic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" /><path
+                                                d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" /></svg>
+                                        <span id="quranComLinkText" class="quran-reciter-name">quran.com</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="quran-playback d-flex flex-column">
+                                <div class="quran-progress-row">
+                                    <div class="quran-time d-flex flex-row justify-content-between">
+                                        <span id="quranTimeCur">0:00</span>
+                                        <span id="quranTimeDur">0:00</span>
+                                    </div>
+                                    <input type="range" id="quranProgress" class="quran-progress" min="0" max="1000"
+                                        value="0" step="1" aria-label="Seek" />
+                                </div>
+
+                                <div class="quran-transport d-flex flex-row align-items-center">
+                                    <button id="quranBack10Btn" type="button" class="quran-skip" aria-label="Back 10 seconds"><svg
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                            stroke-linejoin="round"><path
+                                                d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path
+                                                d="M3 3v5h5" /><text x="12" y="15.5" font-size="7" font-weight="700"
+                                                stroke="none" fill="currentColor" text-anchor="middle"
+                                                font-family="sans-serif">10</text></svg></button>
+                                    <button id="quranPrevBtn" type="button" class="quran-nav-btn" aria-label="Previous"><svg
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path
+                                                d="M7 6h2v12H7z" /><path d="M20 6v12l-9-6z" /></svg></button>
+                                    <button id="quranToggleBtn" type="button" class="quran-toggle" aria-label="Listen"><svg
+                                            class="qicon qplay" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                            fill="currentColor"><path d="M8 5v14l11-7z" /></svg><svg class="qicon qpause"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path
+                                                d="M6 5h4v14H6zM14 5h4v14h-4z" /></svg></button>
+                                    <button id="quranNextBtn" type="button" class="quran-nav-btn" aria-label="Next"><svg
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path
+                                                d="M15 6h2v12h-2z" /><path d="M4 6v12l9-6z" /></svg></button>
+                                    <button id="quranFwd10Btn" type="button" class="quran-skip" aria-label="Forward 10 seconds"><svg
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                            stroke-linejoin="round"><path
+                                                d="M21 12a9 9 0 1 1-9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path
+                                                d="M21 3v5h-5" /><text x="12" y="15.5" font-size="7" font-weight="700"
+                                                stroke="none" fill="currentColor" text-anchor="middle"
+                                                font-family="sans-serif">10</text></svg></button>
+                                </div>
+                            </div>
+
+                            <div class="quran-khatm">
+                                <div class="quran-khatm-head">
+                                    <span id="quranKhatmTitle">Khatm progress</span>
+                                    <span id="quranKhatmCount">0 / 114</span>
+                                </div>
+                                <div id="quranKhatmBar" class="quran-khatm-bar"></div>
+                            </div>
+
+                            <div class="quran-footer">
+                                <button id="quranAutoContinueToggle" type="button" class="quran-auto-toggle" role="switch" aria-checked="true">
+                                    <span id="quranAutoContinueLabel" class="quran-auto-label">Auto-continue next surah</span>
+                                    <span class="quran-switch" aria-hidden="true"><span class="quran-switch-knob"></span></span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div id="quranCongrats" class="quran-congrats-overlay" style="display:none;">
+                        <div class="quran-congrats-inner">
+                            <div class="quran-congrats-flourish" aria-hidden="true">
+                                <span class="quran-congrats-diamond"></span>
+                            </div>
+                            <div id="quranCongratsText" class="quran-congrats-text"></div>
+                            <div class="quran-congrats-dua csb" dir="rtl" lang="ar">
+                                <p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+                                <p>الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ<span class="quran-dua-comma">،</span> وَالصَّلَاةُ وَالسَّلَامُ عَلَى حَبِيبِنَا وَرَسُولِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ <span class="quran-dua-divider" aria-hidden="true">،</span> اللَّهُمَّ رَبَّنَا يَا رَبَّنَا<span class="quran-dua-comma">،</span> تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ<span class="quran-dua-comma">،</span> وَتُبْ عَلَيْنَا يَا مَوْلَانَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ <span class="quran-dua-divider" aria-hidden="true">،</span> وَاهْدِنَا إِلَى الْحَقِّ وَإِلَى صِرَاطٍ مُسْتَقِيمٍ<span class="quran-dua-comma">،</span> وَوَفِّقْنَا لِاتِّبَاعِ الْحَقِّ<span class="quran-dua-comma">،</span> بِبَرَكَةِ الْقُرْآنِ الْعَظِيمِ وَبِحُرْمَةِ حَبِيبِكَ وَرَسُولِكَ الْكَرِيمِ <span class="quran-dua-divider" aria-hidden="true">،</span> وَاعْفُ عَنَّا يَا كَرِيمُ<span class="quran-dua-comma">،</span> وَاعْفُ عَنَّا يَا رَحِيمُ<span class="quran-dua-comma">،</span> وَاغْفِرْ لَنَا ذُنُوبَنَا بِفَضْلِكَ وَكَرَمِكَ<span class="quran-dua-comma">،</span> يَا أَكْرَمَ الْأَكْرَمِينَ وَيَا أَرْحَمَ الرَّاحِمِينَ <span class="quran-dua-divider" aria-hidden="true">،</span> اللَّهُمَّ زَيِّنَّا بِزِينَةِ الْقُرْآنِ<span class="quran-dua-comma">،</span> وَأَكْرِمْنَا بِكَرَامَةِ الْقُرْآنِ<span class="quran-dua-comma">،</span> وَشَرِّفْنَا بِشَرَافَةِ الْقُرْآنِ<span class="quran-dua-comma">،</span> وَأَلْبِسْنَا خِلْعَةَ الْقُرْآنِ<span class="quran-dua-comma">،</span> وَأَدْخِلْنَا الْجَنَّةَ بِشَفَاعَةِ الْقُرْآنِ<span class="quran-dua-comma">،</span> وَارْحَمْ جَمِيعَ أُمَّةِ مُحَمَّدٍ<span class="quran-dua-comma">،</span> يَا رَحِيمُ يَا رَحْمَٰنُ <span class="quran-dua-divider" aria-hidden="true">،</span> اللَّهُمَّ اجْعَلِ الْقُرْآنَ لَنَا فِي الدُّنْيَا قَرِينًا<span class="quran-dua-comma">،</span> وَفِي الْقَبْرِ مُؤْنِسًا<span class="quran-dua-comma">،</span> وَيَوْمَ الْقِيَامَةِ شَفِيعًا<span class="quran-dua-comma">،</span> وَعَلَى الصِّرَاطِ نُورًا<span class="quran-dua-comma">،</span> وَإِلَى الْجَنَّةِ رَفِيقًا<span class="quran-dua-comma">،</span> وَمِنَ النَّارِ سِتْرًا وَحِجَابًا<span class="quran-dua-comma">،</span> وَإِلَى الْخَيْرَاتِ كُلِّهَا دَلِيلًا وَإِمَامًا<span class="quran-dua-comma">،</span> بِفَضْلِكَ وَجُودِكَ وَكَرَمِكَ<span class="quran-dua-comma">،</span> يَا أَكْرَمَ الْأَكْرَمِينَ وَيَا أَرْحَمَ الرَّاحِمِينَ <span class="quran-dua-divider" aria-hidden="true">،</span> يَا قَاضِيَ الْحَاجَاتِ<span class="quran-dua-comma">،</span> وَيَا مُجِيبَ الدَّعَوَاتِ<span class="quran-dua-comma">،</span> اسْتَجِبْ لِدُعَائِنَا بِرَحْمَتِكَ<span class="quran-dua-comma">،</span> يَا أَرْحَمَ الرَّاحِمِينَ <span class="quran-dua-divider" aria-hidden="true">،</span> اللَّهُمَّ تَقَبَّلْ مِنَّا تِلَاوَةَ كِتَابِكَ<span class="quran-dua-comma">،</span> وَارْزُقْنَا فَهْمَهُ وَالْعَمَلَ بِهِ <span class="quran-dua-divider" aria-hidden="true">،</span> وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ <span class="quran-dua-divider" aria-hidden="true">،</span> سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ<span class="quran-dua-comma">،</span> وَسَلَامٌ عَلَى الْمُرْسَلِينَ<span class="quran-dua-comma">،</span> وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</p>
+                            </div>
+                            <button id="quranKhatmReset" type="button" class="quran-congrats-reset"></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div id="footer" class="card-footer bg-darkish pt-1">
+
+                <div class="fdate row mt-1">
+                    <div class="col text-center">
+                        <span class="home-moon-anchor">
+                            <span class="badge bg-light text-dark todaysDateArabic"></span>
+                            <svg id="homeMoon" class="home-moon" role="img" tabindex="0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><defs><linearGradient id="homeMoonFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fef7dc"/><stop offset="0.55" stop-color="#faebb5"/><stop offset="1" stop-color="#e3cc85"/></linearGradient></defs><circle class="home-moon-dark" cx="12" cy="12" r="10"/><path class="home-moon-lit" d="M12 2A10 10 0 0 1 12 22A0 10 0 0 0 12 2Z" fill="url(#homeMoonFill)"/></svg>
+                        </span>
+                    </div>
+                </div>
+                <div class="fdate row mt-1">
+                    <div class="col text-center"><span id="todaysDate" class="badge bg-light text-dark"></span>
+                    </div>
+                </div>
+
+                <div id="vakitsRow1" class="d-flex flex-row mt-2 align-items-start justify-content-around">
+                </div>
+
+                <div id="vakitsRow2" class="d-flex flex-row mt-1 align-items-center justify-content-around">
+                </div>
+
+                <div class="d-none">
+                    <div class="imsakDiv flex-fill vakitDiv"></div>
+                    <div class="fajrDiv flex-fill vakitDiv"></div>
+                    <div class="sunriseDiv flex-fill vakitDiv"></div>
+                    <div class="duhaDiv flex-fill vakitDiv"></div>
+                    <div class="dhuhrDiv flex-fill vakitDiv"></div>
+                    <div class="asrDiv flex-fill vakitDiv"></div>
+                    <div class="maghribDiv flex-fill vakitDiv"></div>
+                    <div class="ishaDiv flex-fill vakitDiv"></div>
+                    <div class="midnightDiv flex-fill vakitDiv"></div>
+                </div>
+
+
+            </div>
+
+            <div id="quranReciterPicker" class="quran-picker" style="display:none;">
+                <div class="quran-picker-head">
+                    <span id="quranPickerTitle">Reciter</span>
+                    <button id="quranPickerClose" type="button" class="quran-picker-close"
+                        aria-label="Close">&times;</button>
+                </div>
+                <div id="quranReciterList" class="quran-picker-list csb"></div>
+            </div>
+
+            <div id="quranSurahPicker" class="quran-picker" style="display:none;">
+                <div class="quran-picker-head">
+                    <span id="quranSurahPickerTitle">Surah</span>
+                    <button id="quranSurahPickerClose" type="button" class="quran-picker-close"
+                        aria-label="Close">&times;</button>
+                </div>
+                <div id="quranSurahList" class="quran-picker-list csb"></div>
+            </div>
+
+        </div>
+    </div>
+    <div id="calcAngleNoticeBar" style="display:none;">
+        <button type="button" id="calcAngleNoticeClose" aria-label="Close">&times;</button>
+        <div id="calcAngleNoticeText"></div>
+    </div>
+    <script src="js/quran-shared.js"></script>
+    <script src="js/quran-surahs.js"></script>
+    <script src="js/quran-reciters.js"></script>
+    <script src="js/html2canvas.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

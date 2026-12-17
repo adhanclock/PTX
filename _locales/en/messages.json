@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "Prayer Times, Quran & Salawat",
+    "description": ""
+  },
+  "short_name": {
+    "message": "PrayerTimes",
+    "description": ""
+  },
+  "description": {
+    "message": "Prayer Times, Quran, Salawat & Hijri calendar.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "en",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "ISNA",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "Fajr",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "Sunrise",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "Duha",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "End of Duha",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "Dhuhr",
+    "description": ""
+  },
+  "asrText": {
+    "message": "Asr",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "Maghrib",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "Isha",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "Midnight",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "Jumuah",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "Remaining",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "Adhan Time",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "Calculation Method",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "Desktop Notifications",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "Desktop notifications are on.",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "Midnight",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "Icon Style",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "Location or Settings Code",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "Offsets & Adhans",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "Quran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Reciter",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Listen",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pause",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Next",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Previous",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Jump to surah…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Mark completed",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Completed",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Surah",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Khatm progress",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Congratulations on your khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Restart",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Auto-continue next surah",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajdah",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "This surah contains a verse of prostration (ayat as-sajdah)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favorite",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Upcoming Holy Days",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Today",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Tomorrow",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "in {n} days",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "No upcoming holy days",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamic New Year",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Day of Ashura",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid an-Nabi ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra and Mi'raj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "First Day of Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Mid-Sha'ban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "First Day of Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "First Day of Dhu al-Hijjah",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Day of Tarwiyah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Day of Arafah",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "Adhan & Qur'an Audio Volume",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "Hijri Date Offset (Days)",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "Iftar In",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "Hanafi Madhhab Late Asr",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "Thanks for sharing!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "Language",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24-hour",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "Elapsed",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "Enable Adhan Calls",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "Settings Code",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "Settings Code contains all your preferences at the time it was generated, including location, calculation method, custom time offsets, and adhan settings. You can use it to quickly restore your setup on a new device or share it with others. Click on the button to copy it.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "copied!",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "Weekdays",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "Everyday",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "before",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "after",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "1/3 of Night",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "2/3 of Night",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "min",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "Alarms always play, even when adhan calls are off.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "No alarms set.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "Alarm",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "Nafl Alarm",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "Alarms",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "Add",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "New Moon",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "Waxing Crescent",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "First Quarter",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "Waxing Gibbous",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "Full Moon",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "Waning Gibbous",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "Last Quarter",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "Waning Crescent",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "Please follow your local religious authority when determining important Islamic dates, such as the beginning of Ramadan and the days of Eid. The Hijri date displayed here may differ from local moon sighting announcements.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

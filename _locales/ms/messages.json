@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "Waktu Solat, Al-Quran & Selawat",
+    "description": ""
+  },
+  "short_name": {
+    "message": "Waktu Solat",
+    "description": ""
+  },
+  "description": {
+    "message": "Waktu solat, Al-Quran, Selawat & kalendar Hijrah.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "ms",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "JAKIM",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "Subuh",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "Syuruk",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "Duha",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "Tamat Duha",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "Zohor",
+    "description": ""
+  },
+  "asrText": {
+    "message": "Asar",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "Maghrib",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "Isyak",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "T Malam",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "Jumaat",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "Masa yang berbaki",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "Waktu Azan",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "Kaedah pengiraan",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "Aktifkan pemberitahuan desktop",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "Pemberitahuan desktop dihidupkan.",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "Tengah Malam",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "Pilih ikon pilihan anda",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "Lokasi atau Kod Tetapan",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "Tetapan Offset & Azan",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "Al-Quran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Qari",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Dengar",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Jeda",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Seterusnya",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Sebelumnya",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Pergi ke surah…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Tandakan selesai",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Selesai",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Surah",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Kemajuan khatam",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Tahniah atas khatam anda!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Mula semula",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Teruskan automatik ke surah seterusnya",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sajdah",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Surah ini mengandungi ayat sajdah (ayat as-sajdah)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Kegemaran",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Hari Kebesaran Akan Datang",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Hari ini",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Esok",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "dalam {n} hari",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Tiada hari kebesaran akan datang",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Tahun Baru Hijrah",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Hari Asyura",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Maulidur Rasul ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Israk Mikraj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Hari Pertama Rejab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Lailaturagaib",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Nisfu Syaaban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Hari Pertama Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Lailatulqadar",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Hari Raya Aidilfitri",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Hari Pertama Zulhijah",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Hari Tarwiah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Hari Arafah",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Hari Raya Aidiladha",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "Volum Azan & Al-Quran",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "Tarikh mengimbangi Hijriah",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "Iftar",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "Hanafi Asar",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "Terima kasih",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "Bahasa",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24 Jam",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "Masa Berlalu",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "Aktifkan Azan",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "Kod Tetapan",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "Kod Tetapan anda mengandungi semua keutamaan sambungan pada masa ia dijana, termasuk lokasi, kaedah pengiraan, pelarasan masa tersuai, dan tetapan azan. Gunakannya untuk memulihkan tetapan anda dengan cepat pada peranti baharu atau berkongsinya dengan orang lain.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "Disalin",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "Pengiraan waktu solat bagi kaedah pilihan anda ({method}) telah dikemas kini untuk ketepatan yang lebih baik. Sebarang pelarasan masa manual (offset) yang anda tetapkan sebelum ini telah ditetapkan semula kepada 0. Sila semak waktu solat anda dan tetapkan semula offset hanya jika anda masih memerlukannya.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "Hari bekerja",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "Setiap hari",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "sebelum",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "selepas",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "1/3 malam",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "2/3 malam",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "minit",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "Penggera sentiasa dimainkan, walaupun azan dimatikan.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "Tiada penggera ditetapkan.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "Penggera",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "Penggera Nafl",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "Penggera",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "Tambah",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "Bulan baharu",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "Sabit muda",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "Suku pertama",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "Cembung muda",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "Bulan purnama",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "Cembung tua",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "Suku akhir",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "Sabit tua",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "Sila ikut pihak berkuasa agama tempatan anda dalam menentukan tarikh penting Islam, seperti permulaan Ramadan dan hari raya. Tarikh Hijrah yang dipaparkan di sini mungkin berbeza daripada pengumuman rukyah hilal tempatan.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

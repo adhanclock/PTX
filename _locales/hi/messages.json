@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "नमाज़ का समय, क़ुरआन और सलवात",
+    "description": ""
+  },
+  "short_name": {
+    "message": "अज़ान के दौरान",
+    "description": ""
+  },
+  "description": {
+    "message": "नमाज़ का समय, कुरान, दरूद और हिजरी कैलेंडर।",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "hi",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "ISNA",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "फज्र",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "सूर्योदय",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "दुहा",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "दुहा का अंत",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "ज़ोहर",
+    "description": ""
+  },
+  "asrText": {
+    "message": "असर",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "मगरिब",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "ईशा",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "आधी रात",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "जुम्माह",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "बचा हुआ समय",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "अज़ान के दौरान",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "लेखांकन विधि",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "डेस्कटॉप सूचनाएं",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "डेस्कटॉप सूचनाएं चालू हैं",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "आधी रात",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "अपने आइकन का प्रकार चुनें",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "स्थान या सेटिंग्स कोड",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "ऑफ़सेट सेटिंग्स और अज़ान",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "क़ुरआन",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "क़ारी",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "सुनें",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "रोकें",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "अगला",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "पिछला",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "सूरह पर जाएँ…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "पूर्ण के रूप में चिह्नित करें",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "पूर्ण",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "सूरह",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "ख़त्म की प्रगति",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "आपके ख़त्म पर बधाई!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "फिर से शुरू करें",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "अगली सूरह अपने आप चलाएँ",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "सजदा",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "इस सूरह में सजदे की आयत है (आयत अस-सजदा)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "पसंदीदा",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "आगामी पावन दिन",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "आज",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "कल",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "{n} दिन में",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "कोई आगामी पावन दिन नहीं",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "इस्लामी नव वर्ष",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "आशूरा का दिन",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "मौलिद (पैग़म्बर ﷺ का जन्मदिन)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "इसरा और मेराज",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "रजब का पहला दिन",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "लैलतुर-रग़ाइब",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "शाबान की 15वीं रात",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "रमज़ान का पहला दिन",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "लैलतुल-क़द्र (शब-ए-क़द्र)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "ईद-उल-फ़ित्र",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "ज़िलहिज्जा का पहला दिन",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "तरविया का दिन",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "अरफ़ा का दिन",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "ईद-उल-अज़हा (बकरीद)",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "अज़ान और क़ुरआन की आवाज़",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "हिजरी तिथि ऑफसेट (दिन)",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "इफ्तार से पहले",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "हनफ़ी माधबी के असर के दौरान",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "साझा करने के लिए धन्यवाद!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "भाषा",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24 घंटे का",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "बीता हुआ समय",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "अज़ान सक्षम करें",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "सेटिंग्स कोड",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "आपका सेटिंग्स कोड उसके बनाए जाने के समय सभी एक्सटेंशन सेटिंग्स को शामिल करता है, जैसे स्थान, गणना विधि, कस्टम समय समायोजन और अज़ान सेटिंग्स। इसे नए डिवाइस पर अपनी सेटिंग्स जल्दी से पुनः प्राप्त करने या दूसरों के साथ साझा करने के लिए उपयोग करें।",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "कॉपी किया गया",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "सप्ताह के दिन",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "प्रतिदिन",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "पहले",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "बाद",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "रात का 1/3",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "रात का 2/3",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "मिनट",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "अज़ान बंद होने पर भी अलार्म हमेशा बजते हैं।",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "कोई अलार्म सेट नहीं है।",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "अलार्म",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "नफ़्ल अलार्म",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "अलार्म",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "जोड़ें",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "अमावस्या",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "बढ़ता अर्धचंद्र",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "प्रथम चतुर्थांश",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "बढ़ता उत्तल चंद्र",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "पूर्णिमा",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "घटता उत्तल चंद्र",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "अंतिम चतुर्थांश",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "घटता अर्धचंद्र",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "रमज़ान की शुरुआत और ईद के दिनों जैसी महत्वपूर्ण इस्लामी तिथियाँ तय करने के लिए कृपया अपने स्थानीय धार्मिक प्राधिकरण का पालन करें। यहाँ दिखाई गई हिजरी तिथि स्थानीय चाँद दिखने की घोषणाओं से भिन्न हो सकती है।",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

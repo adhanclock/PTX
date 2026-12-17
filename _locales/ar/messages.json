@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "مواقيت الصلاة والقرآن والصلاة على النبي",
+    "description": ""
+  },
+  "short_name": {
+    "message": "مواعيد الصلاة",
+    "description": ""
+  },
+  "description": {
+    "message": "مواقيت الصلاة، القرآن، الصلاة على النبي والتقويم الهجري.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "ar",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "MWL",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "إمساك",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "الفجر",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "الشروق",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "الضحى",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "نهاية الضحى",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "الظهر",
+    "description": ""
+  },
+  "asrText": {
+    "message": "العصر",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "المغرب",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "العشاء",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "نصف الليل",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "الجمعة",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "الوقت المتبقي",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "موعد الآذان",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "طريقة الحساب",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "تمكين إشعارات سطح المكتب",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "إشعارات سطح المكتب قيد التشغيل",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "إمساك",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "نصف الليل",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "اختر نمط الأيقونة الخاصة بك",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "الموقع أو رمز الإعدادات",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "إعدادات التمكين والأذان",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "القرآن",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "القارئ",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "استماع",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "إيقاف",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "التالي",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "السابق",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "انتقل إلى سورة…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "تحديد كمكتمل",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "مكتمل",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "سورة",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "الختمة",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "مبارك عليك الختم!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "ابدأ من جديد",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "الاستمرار إلى السورة التالية",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "سجدة",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "تحتوي هذه السورة على آية سجدة",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "المفضلة",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "الأيام المباركة القادمة",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "اليوم",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "غدًا",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "بعد {n} يوم",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "لا توجد أيام مباركة قادمة",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "رأس السنة الهجرية",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "يوم عاشوراء",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "المولد النبوي ﷺ",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "الإسراء والمعراج",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "أول أيام رجب",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "ليلة الرغائب",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "ليلة النصف من شعبان",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "أول أيام رمضان",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "ليلة القدر",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "عيد الفطر",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "أول أيام ذي الحجة",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "يوم التروية",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "يوم عرفة",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "عيد الأضحى",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "مستوى صوت الأذان والقرآن",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "موازنة التاريخ",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "الإفطار في",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "حنفي العصر",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "شكرا للمشاركة",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "لغة",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24 ساعة",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "الوقت المنقضي",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "تفعيل الأذان",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "رمز الإعدادات",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": ".يحتوي رمز الإعدادات على جميع تفضيلاتك في الوقت الذي تم إنشاؤه فيه، بما في ذلك الموقع وطريقة الحساب وفواصل الزمن المخصصة وإعدادات الأذان. يمكنك استخدامه لاستعادة إعداداتك بسرعة على جهاز جديد أو مشاركته مع الآخرين. اضغط على الزر لنسخه",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "تم النسخ",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "تم تحديث حساب أوقات الصلاة للطريقة المختارة ({method}) لتحسين الدقة. تمت إعادة تعيين أي تعديلات زمنية يدوية (إزاحات) كنت قد ضبطتها إلى 0. يرجى مراجعة أوقات الصلاة وإعادة ضبط الإزاحات فقط إذا كنت لا تزال بحاجة إليها.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "أيام الأسبوع",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "كل يوم",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "قبل",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "بعد",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "ثلث الليل",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "ثلثا الليل",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "دقيقة",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "تُشغَّل المنبهات دائمًا، حتى عند إيقاف الأذان.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "لا توجد منبهات.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "منبه",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "منبه النافلة",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "المنبهات",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "إضافة",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "محاق",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "هلال متزايد",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "التربيع الأول",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "أحدب متزايد",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "بدر",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "أحدب متناقص",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "التربيع الأخير",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "هلال متناقص",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "يُرجى اتباع المرجعية الدينية المحلية في تحديد التواريخ الإسلامية المهمة، مثل بداية شهر رمضان وأيام العيد. قد يختلف التاريخ الهجري المعروض هنا عن إعلانات رؤية الهلال المحلية.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

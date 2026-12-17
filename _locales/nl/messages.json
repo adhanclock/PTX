@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "Gebedstijden, Koran & Salawat",
+    "description": ""
+  },
+  "short_name": {
+    "message": "Gebedstijden",
+    "description": ""
+  },
+  "description": {
+    "message": "Gebedstijden, Koran, Salawat & Hijri-kalender.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "nl",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "EUDiyanet",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "Fajr",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "Ishraq",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "Duha",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "Einde Duha",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "Dhuhr",
+    "description": ""
+  },
+  "asrText": {
+    "message": "Asr",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "Maghrib",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "Isha",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "Midnacht",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "Jumuah",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "Overgebleven tijd",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "Azan-tijd",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "Rekenmethode",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "Bureaublad notificaties",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "Desktopmeldingen zijn ingeschakeld.",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "Imsak",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "Midnacht",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "Kies uw pictogramstijl",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "Locatie of Instellingscode",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "Offset-instellingen en Adhans",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "Koran",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Voordrager",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Luisteren",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Pauze",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Volgende",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Vorige",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Ga naar soera…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Markeren als voltooid",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Voltooid",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Soera",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Khatm-voortgang",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Gefeliciteerd met je khatm!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Opnieuw",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Volgende soera automatisch afspelen",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Sadjda",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "Deze soera bevat een buigingsvers (ayat as-sadjda)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Favoriet",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Aankomende feestdagen",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Vandaag",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Morgen",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "over {n} dagen",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Geen aankomende feestdagen",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Islamitisch Nieuwjaar",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "Asjoera",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Mawlid (geboortedag van de Profeet ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Isra en Mi'raj",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Eerste dag van Rajab",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Laylat al-Raghaib (Nacht van de Wensen)",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Halverwege Sha'ban",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Eerste dag van de Ramadan",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Laylat al-Qadr (Nacht van de Beschikking)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Eid al-Fitr (Suikerfeest)",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Eerste dag van Dhu al-Hijja",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "Dag van Tarwiyah",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "Dag van Arafat",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Eid al-Adha (Offerfeest)",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "Volume van Adhan en Koran",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "Hijri-datumverschuiving (dagen)",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "Iftar in",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "Hanafi Madhhab Late Asr",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "Bedankt voor het delen!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "Taal",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24-uurs",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "Verstreken tijd",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "Adhans inschakelen",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "Instellingscode",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "Je Instellingscode bevat al je extensievoorkeuren op het moment van aanmaak, inclusief locatie, berekeningsmethode, aangepaste tijdsinstellingen en adhan-instellingen. Gebruik het om je instellingen snel te herstellen op een nieuw apparaat of om ze te delen met anderen.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "Gekopieerd",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "De berekening van gebedstijden voor je gekozen methode ({method}) is bijgewerkt voor betere nauwkeurigheid. Alle handmatige tijdcorrecties (offsets) die je had ingesteld, zijn teruggezet naar 0. Controleer je gebedstijden en pas offsets alleen opnieuw toe als je ze nog nodig hebt.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "Weekdagen",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "Elke dag",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "voor",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "na",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "1/3 van de nacht",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "2/3 van de nacht",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "min",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "Alarmen worden altijd afgespeeld, ook als de adhan uit staat.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "Geen alarmen ingesteld.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "Alarm",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "Nafl-alarm",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "Alarmen",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "Toevoegen",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "Nieuwe maan",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "Wassende sikkel",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "Eerste kwartier",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "Wassende maan",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "Volle maan",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "Afnemende maan",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "Laatste kwartier",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "Afnemende sikkel",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "Volg uw plaatselijke religieuze autoriteit bij het bepalen van belangrijke islamitische data, zoals het begin van de ramadan en de dagen van Eid. De hier getoonde Hijri-datum kan afwijken van plaatselijke aankondigingen over de maanwaarneming.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}

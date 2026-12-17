@@ -1,0 +1,390 @@
+﻿{
+  "name": {
+    "message": "Час молитви, Коран і Салават",
+    "description": ""
+  },
+  "short_name": {
+    "message": "Час молитви",
+    "description": ""
+  },
+  "description": {
+    "message": "Час молитви, Коран, Салават і календар Хіджри.",
+    "description": ""
+  },
+  "languageCode": {
+    "message": "uk",
+    "description": ""
+  },
+  "defaultMethod": {
+    "message": "ISNA",
+    "description": ""
+  },
+  "imsakText": {
+    "message": "Імсак",
+    "description": ""
+  },
+  "fajrText": {
+    "message": "Фаджр",
+    "description": ""
+  },
+  "sunriseText": {
+    "message": "Схід сонця",
+    "description": ""
+  },
+  "duhaText": {
+    "message": "Духа",
+    "description": ""
+  },
+  "duhaendText": {
+    "message": "Кінець Духа",
+    "description": ""
+  },
+  "dhuhrText": {
+    "message": "Зухр",
+    "description": ""
+  },
+  "asrText": {
+    "message": "Аср",
+    "description": ""
+  },
+  "maghribText": {
+    "message": "Магріб",
+    "description": ""
+  },
+  "ishaText": {
+    "message": "Іша",
+    "description": ""
+  },
+  "midnightText": {
+    "message": "Опівніч",
+    "description": ""
+  },
+  "jumuaText": {
+    "message": "Джума",
+    "description": ""
+  },
+  "nextTextTitle": {
+    "message": "Залишилося",
+    "description": ""
+  },
+  "azanTimeTitle": {
+    "message": "Час Азана",
+    "description": ""
+  },
+  "calculationMethodTitle": {
+    "message": "Метод розрахунку",
+    "description": ""
+  },
+  "desktopNotificationsTitle": {
+    "message": "Сповіщення на робочому столі",
+    "description": ""
+  },
+  "desktopNotificationsOnTitle": {
+    "message": "Сповіщення на робочому столі ввімкнено.",
+    "description": ""
+  },
+  "showImsakTitle": {
+    "message": "Імсак",
+    "description": ""
+  },
+  "showMidnightTitle": {
+    "message": "Опівніч",
+    "description": ""
+  },
+  "iconTitle": {
+    "message": "Стиль значка",
+    "description": ""
+  },
+  "addressTitle": {
+    "message": "Місцезнаходження або код налаштувань",
+    "description": ""
+  },
+  "adhansAndOffsetsTitle": {
+    "message": "Зміщення часу молитви (хвилини)",
+    "description": ""
+  },
+  "quranTitleText": {
+    "message": "Коран",
+    "description": ""
+  },
+  "quranReciterText": {
+    "message": "Чтець",
+    "description": ""
+  },
+  "quranListenText": {
+    "message": "Слухати",
+    "description": ""
+  },
+  "quranPauseText": {
+    "message": "Пауза",
+    "description": ""
+  },
+  "quranNextText": {
+    "message": "Наступна",
+    "description": ""
+  },
+  "quranPreviousText": {
+    "message": "Попередня",
+    "description": ""
+  },
+  "quranJumpToText": {
+    "message": "Перейти до сури…",
+    "description": ""
+  },
+  "quranMarkCompletedText": {
+    "message": "Позначити як прочитану",
+    "description": ""
+  },
+  "quranCompletedText": {
+    "message": "Прочитано",
+    "description": ""
+  },
+  "quranSurahText": {
+    "message": "Сура",
+    "description": ""
+  },
+  "quranProgressText": {
+    "message": "Прогрес хатму",
+    "description": ""
+  },
+  "quranCongratsText": {
+    "message": "Вітаємо із завершенням хатму!",
+    "description": ""
+  },
+  "quranResetText": {
+    "message": "Почати знову",
+    "description": ""
+  },
+  "quranAutoContinueText": {
+    "message": "Автоматично переходити до наступної сури",
+    "description": ""
+  },
+  "quranSajdaText": {
+    "message": "Саджда",
+    "description": ""
+  },
+  "quranSajdaTipText": {
+    "message": "У цій сурі є аят земного поклону (аят ас-саджда)",
+    "description": ""
+  },
+  "quranFavoriteText": {
+    "message": "Обране",
+    "description": ""
+  },
+  "calendarUpcomingHolydaysText": {
+    "message": "Найближчі свята",
+    "description": ""
+  },
+  "calendarTodayText": {
+    "message": "Сьогодні",
+    "description": ""
+  },
+  "calendarTomorrowText": {
+    "message": "Завтра",
+    "description": ""
+  },
+  "calendarInDaysText": {
+    "message": "через {n} дн.",
+    "description": ""
+  },
+  "calendarNoUpcomingText": {
+    "message": "Найближчих свят немає",
+    "description": ""
+  },
+  "calendarHijriNewYearText": {
+    "message": "Ісламський Новий рік",
+    "description": ""
+  },
+  "calendarAshuraText": {
+    "message": "День Ашура",
+    "description": ""
+  },
+  "calendarMawlidText": {
+    "message": "Мавлід (народження Пророка ﷺ)",
+    "description": ""
+  },
+  "calendarIsraMirajText": {
+    "message": "Іср'а та Міґ'радж",
+    "description": ""
+  },
+  "calendarRajabStartText": {
+    "message": "Перший день Раджаба",
+    "description": ""
+  },
+  "calendarLaylatAlRaghaibText": {
+    "message": "Лайлят аль-Рагаїб",
+    "description": ""
+  },
+  "calendarMidShabanText": {
+    "message": "Середина Шаабана",
+    "description": ""
+  },
+  "calendarRamadanStartText": {
+    "message": "Перший день Рамадану",
+    "description": ""
+  },
+  "calendarLaylatAlQadrText": {
+    "message": "Лайлят аль-Кадр (Ніч призначення)",
+    "description": ""
+  },
+  "calendarEidAlFitrText": {
+    "message": "Ід аль-Фітр",
+    "description": ""
+  },
+  "calendarDhulHijjahStartText": {
+    "message": "Перший день Зуль-Гіджжа",
+    "description": ""
+  },
+  "calendarTarwiyahText": {
+    "message": "День Тарвія",
+    "description": ""
+  },
+  "calendarArafahText": {
+    "message": "День Арафат",
+    "description": ""
+  },
+  "calendarEidAlAdhaText": {
+    "message": "Ід аль-Адха (Курбан-байрам)",
+    "description": ""
+  },
+  "audioVolumeTitle": {
+    "message": "Гучність азану та Корану",
+    "description": ""
+  },
+  "hijriDateOffsetTitle": {
+    "message": "Налаштування зсуву та азани",
+    "description": ""
+  },
+  "remainingForIftarTitle": {
+    "message": "Іфтар",
+    "description": ""
+  },
+  "hanafiAsrTitle": {
+    "message": "Ханафітський Мазхаб Пізній Аср",
+    "description": ""
+  },
+  "shareTitle": {
+    "message": "Дякую, що поділились!",
+    "description": ""
+  },
+  "changeLanguageText": {
+    "message": "Мова",
+    "description": ""
+  },
+  "hour24Title": {
+    "message": "24-годинний",
+    "description": ""
+  },
+  "elapsedTimeTitle": {
+    "message": "Минулий час",
+    "description": ""
+  },
+  "enableAdhanCallsTitle": {
+    "message": "Увімкнути азани",
+    "description": ""
+  },
+  "settingsCodeTitle": {
+    "message": "Код налаштувань",
+    "description": ""
+  },
+  "settingsCodeInfo": {
+    "message": "Ваш код налаштувань містить усі параметри розширення на момент його створення, зокрема місцезнаходження, метод обчислення, індивідуальні зміщення часу та налаштування азану. Використовуйте його, щоб швидко відновити налаштування на новому пристрої або поділитися ними з іншими.",
+    "description": ""
+  },
+  "copiedText": {
+    "message": "Скопійовано",
+    "description": ""
+  },
+  "calcAngleUpdateNotice": {
+    "message": "The prayer time calculation for your selected method ({method}) has been updated for improved accuracy. Any manual time adjustments (offsets) you had set were reset to 0. Please review your prayer times and re-apply offsets only if you still need them.",
+    "description": "One-time notice shown after v2.0.20 when a calculation method's angles changed and manual offsets were reset."
+  },
+  "weekdaysText": {
+    "message": "У будні",
+    "description": "Alarm frequency option: weekdays (Mon-Fri)"
+  },
+  "everydayText": {
+    "message": "Щодня",
+    "description": "Alarm frequency option: every day"
+  },
+  "beforeText": {
+    "message": "до",
+    "description": "Nafl alarm timing: before the prayer/night point"
+  },
+  "afterText": {
+    "message": "після",
+    "description": "Nafl alarm timing: after the prayer/night point"
+  },
+  "oneThirdText": {
+    "message": "1/3 ночі",
+    "description": "Nafl alarm anchor: one third of the night"
+  },
+  "twoThirdText": {
+    "message": "2/3 ночі",
+    "description": "Nafl alarm anchor: two thirds of the night"
+  },
+  "minText": {
+    "message": "хв",
+    "description": "Abbreviation for minutes, shown in the nafl-alarm dropdown (e.g. '15 min')"
+  },
+  "alarmsNoteText": {
+    "message": "Будильники завжди відтворюються, навіть коли азан вимкнено.",
+    "description": "Note on the alarm page: alarms fire regardless of the adhan on/off setting"
+  },
+  "noAlarmsText": {
+    "message": "Будильники не встановлено.",
+    "description": "Empty-state text shown on the alarm page when no alarms are set"
+  },
+  "alarmTabText": {
+    "message": "Будильник",
+    "description": "Alarm tab title (shown after a + )"
+  },
+  "naflTabText": {
+    "message": "Нафль-будильник",
+    "description": "Nafl (voluntary prayer) alarm tab title (shown after a + )"
+  },
+  "alarmsHeaderText": {
+    "message": "Будильники",
+    "description": "Alarm page header: the Alarms list title, shown with a count e.g. Alarms (2)"
+  },
+  "addAlarmText": {
+    "message": "Додати",
+    "description": "Alarm page button that opens the add-alarm form"
+  },
+  "moonNewMoonText": {
+    "message": "Новий місяць",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingCrescentText": {
+    "message": "Молодий місяць",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFirstQuarterText": {
+    "message": "Перша чверть",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaxingGibbousText": {
+    "message": "Зростаючий місяць",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonFullMoonText": {
+    "message": "Повня",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningGibbousText": {
+    "message": "Спадний місяць",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonLastQuarterText": {
+    "message": "Остання чверть",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "moonWaningCrescentText": {
+    "message": "Старий місяць",
+    "description": "Moon phase name, shown as the tooltip of the moon next to the Hijri date on the home screen"
+  },
+  "hijriDateOffsetInfo": {
+    "message": "Будь ласка, визначаючи важливі ісламські дати, як-от початок Рамадану та дні Ід, дотримуйтеся вказівок місцевого релігійного керівництва. Показана тут дата за хіджрою може відрізнятися від місцевих оголошень про спостереження місяця.",
+    "description": "Tooltip of the (i) icon next to the Hijri Date Offset setting"
+  }
+}
